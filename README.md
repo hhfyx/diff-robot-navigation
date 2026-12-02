@@ -85,49 +85,62 @@ ros2 launch diff_chassis_description display.launch.py
 
 ```
 .
-├── README.md                       本文件
-├── docs/                           文档（规格书、开题报告、计划）
-│   ├── 技术规格书.md               ★ 接手必读
+├── README.md                          本文件
+├── docs/                              文档
+│   ├── 任务书_导师版.docx             ★ 导师正式任务书（最高优先级）
+│   ├── 执行计划_按导师任务书.xlsx       ★ 24 周计划（2026.12–2027.05）
+│   ├── 技术规格书.md / .docx          技术规格与故障速查
 │   ├── 开题报告.docx
-│   ├── 任务书.docx
-│   └── 两个月执行计划.xlsx
-├── src/                            ROS 2 工作空间源码
-│   └── diff_chassis/               机器人描述包
-│       ├── urdf/                   URDF 模型
-│       ├── meshes/                 STL 网格
-│       ├── launch/                 启动文件（ROS 2 Python 格式）
-│       ├── config/                 参数配置
-│       ├── CMakeLists.txt          ament_cmake
-│       └── package.xml
-├── firmware/                       STM32 底盘固件（硬件同学维护）
-├── tools/                          分析脚本
-└── .gitignore
+│   └── README.md                      文档索引与进度对照
+├── src/                               ROS 2 工作空间
+│   ├── diff_chassis/                  机器人描述
+│   │   ├── urdf/                      xacro 主模型 + 原始导出
+│   │   ├── meshes/                    6 个 STL
+│   │   ├── launch/                    display / gazebo
+│   │   └── config/                    ros2_control.yaml 等
+│   ├── diffbot_control/               底盘驱动
+│   │   ├── diffbot_system.cpp         Gazebo 硬件接口（已完成）
+│   │   └── diffbot_serial_system.cpp  实车串口（骨架，待实现）
+│   ├── diffbot_bringup/               顶层启动
+│   │   ├── launch/                    bringup / mapping / localization
+│   │   └── config/                    ekf / amcl / slam_toolbox
+│   └── diffbot_nav/                   导航
+│       ├── config/nav2_params.yaml
+│       ├── diffbot_nav/send_goals.py  单点导航量化测试
+│       ├── launch/                    nav / nav_gui / nav_slam
+│       ├── maps/room_map
+│       └── worlds/mapping_quality.world
+├── firmware/                          STM32 固件（硬件同学维护）
+├── scripts/                           环境自检、依赖安装、编译
+├── tools/                             模型分析工具
+└── .gitignore / .gitattributes
 ```
 
 ---
 
-## 开发路线（16 步）
+## 开发路线（按导师任务书）
 
-| 步骤 | 内容 | 依赖硬件 |
-|---|---|---|
-| 1 | 环境：Ubuntu + ROS 2 Humble | 否 |
-| 2 | 仿真环境：Gazebo + nav2 示例跑通 | 否 |
-| 3 | URDF 补全：base_footprint / ament / gazebo 标签 | 否 |
-| 4 | 仿真车可控：gazebo 差速插件 + gz_ros2_control | 否 |
-| 5 | 仿真建图：Gazebo 场地 + slam_toolbox | 否 |
-| 6 | 仿真导航：Nav2 单点导航 | 否 |
-| 7 | 串口对接：serial 节点（可先用假数据） | 部分 |
-| 8 | ros2_control 硬件接口插件 | 是 |
-| 9 | 标定：轮径 / 轮距 / CPR | 是 |
-| 10 | EKF 融合：对比开/关效果 | 是 |
-| 11 | 实车建图 | 是 |
-| 12 | 实车定位：AMCL + 重定位 | 是 |
-| 13 | 单点导航：代价地图调参 + 安全层 | 是 |
-| 14 | 算法对比：六算法 × 多场景 | 是 |
-| 15 | 系统集成：统一 launch + 鲁棒性测试 | 是 |
-| 16 | 论文撰写 | 否 |
+导师已下达正式任务书（`docs/任务书_导师版.docx`），9 项主要任务、四阶段进度。以该文件为准。
 
-**第 1–6 步完全不依赖硬件。硬件延期时继续推进，不要停等。**
+| 任务书条目 | 内容 | 状态 | 计划周次 |
+|---|---|---|---|
+| 1 | 系统建模：运动学、里程计模型、URDF 与 TF | ✅ 基本完成 | 1–2 |
+| 2 | 环境感知与建图：**gmapping 或 cartographer** | ⚠️ 用 slam_toolbox，需替换 | 3–4 |
+| 3 | 多源里程计融合：EKF + 三类试验 | ✅ 融合完成，试验待补 | 5–6 |
+| 4 | 全局定位：AMCL + 参数影响分析 | ✅ 定位完成，分析待补 | 7–8 |
+| 5 | 全局规划：**自编 A\*、Dijkstra、RRT\*** | 🔲 未开始 | 9–12 |
+| 6 | 局部规划：DWA 与 TEB，动静障碍对比 | ⚠️ 现用 RPP，需改 | 13–15 |
+| 7 | **轨迹平滑（贝塞尔/B样条）+ 纯跟踪** | 🔲 未开始 | 17–18 |
+| 8 | 仿真与实物验证：≥3 场景 ×10 次 | 🔲 仿真部分可做 | 19–21 |
+| 9 | 撰写论文（正文 ≥1.5 万字） | 🔲 未开始 | 23–24 |
+
+**与早期计划的关键差异**（重要）：
+
+- 建图从 slam_toolbox 改为 **gmapping / cartographer**
+- 全局规划要求**自编算法**，不是配置现成插件
+- 新增**路径平滑**与**纯跟踪控制**两个环节，原计划完全没有
+
+详细周计划见 `docs/执行计划_按导师任务书.xlsx`。
 
 ---
 
