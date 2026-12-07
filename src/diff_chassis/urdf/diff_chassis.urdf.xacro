@@ -133,27 +133,51 @@
       </geometry>
     </collision>
     <collision name="collision_post_front_left">
-      <origin xyz="0.140 0.070 0.229" rpy="0 0 0"/>
+      <origin xyz="0.140 0.070 0.135" rpy="0 0 0"/>
       <geometry>
-        <box size="0.020 0.020 0.398"/>
+        <box size="0.020 0.020 0.210"/>
       </geometry>
     </collision>
-    <collision name="collision_post_front_right">
-      <origin xyz="0.140 -0.070 0.229" rpy="0 0 0"/>
+    <collision name="collision_post_front_left_upper">
+      <origin xyz="0.140 0.070 0.369" rpy="0 0 0"/>
       <geometry>
-        <box size="0.020 0.020 0.398"/>
+        <box size="0.020 0.020 0.118"/>
       </geometry>
     </collision>
-    <collision name="collision_post_rear_left">
-      <origin xyz="-0.140 0.070 0.229" rpy="0 0 0"/>
+    <collision name="collision_post_front_right_lower">
+      <origin xyz="0.140 -0.070 0.135" rpy="0 0 0"/>
       <geometry>
-        <box size="0.020 0.020 0.398"/>
+        <box size="0.020 0.020 0.210"/>
       </geometry>
     </collision>
-    <collision name="collision_post_rear_right">
-      <origin xyz="-0.140 -0.070 0.229" rpy="0 0 0"/>
+    <collision name="collision_post_front_right_upper">
+      <origin xyz="0.140 -0.070 0.369" rpy="0 0 0"/>
       <geometry>
-        <box size="0.020 0.020 0.398"/>
+        <box size="0.020 0.020 0.118"/>
+      </geometry>
+    </collision>
+    <collision name="collision_post_rear_left_lower">
+      <origin xyz="-0.140 0.070 0.135" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.020 0.020 0.210"/>
+      </geometry>
+    </collision>
+    <collision name="collision_post_rear_left_upper">
+      <origin xyz="-0.140 0.070 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.020 0.020 0.118"/>
+      </geometry>
+    </collision>
+    <collision name="collision_post_rear_right_lower">
+      <origin xyz="-0.140 -0.070 0.135" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.020 0.020 0.210"/>
+      </geometry>
+    </collision>
+    <collision name="collision_post_rear_right_upper">
+      <origin xyz="-0.140 -0.070 0.369" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.020 0.020 0.118"/>
       </geometry>
     </collision>
   </link>
