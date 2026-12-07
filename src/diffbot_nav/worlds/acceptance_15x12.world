@@ -1,0 +1,184 @@
+<?xml version="1.0" ?>
+<!-- 15 x 12 m 验收场地（由 2026-11-23/experiments/work/make_world.py 生成，勿手改）。
+     外墙中心线 15.0 x 12.0 m；西侧长直走廊 1.38 m 宽 9.2 m 长；
+     隔墙门洞 1.0 m（车体 0.44 m）；东南房间 box_b 为需绕行的纵向挡板。 -->
+<sdf version="1.6">
+  <gui fullscreen="0">
+    <camera name="user_camera">
+      <pose>0 -14 12 0 0.9 0</pose>
+    </camera>
+  </gui>
+  <world name="default">
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>0.6 0.6 0.6 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation><range>1000</range><constant>0.9</constant><linear>0.01</linear><quadratic>0.001</quadratic></attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="wall_south">
+      <static>true</static>
+      <pose>0.0 -6.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>15.12 0.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>15.12 0.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_north">
+      <static>true</static>
+      <pose>0.0 6.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>15.12 0.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>15.12 0.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_west">
+      <static>true</static>
+      <pose>-7.5 0.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.12 12.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.12 12.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_east">
+      <static>true</static>
+      <pose>7.5 0.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.12 12.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.12 12.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="p1_lower">
+      <static>true</static>
+      <pose>1.0 -3.25 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.12 5.5 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.12 5.5 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="p1_upper">
+      <static>true</static>
+      <pose>1.0 1.25 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.12 1.5 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.12 1.5 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="p2_left">
+      <static>true</static>
+      <pose>3.25 2.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>4.5 0.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>4.5 0.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="p2_right">
+      <static>true</static>
+      <pose>7.0 2.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>1.0 0.12 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>1.0 0.12 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="corridor_east_wall">
+      <static>true</static>
+      <pose>-6.0 0.0 0.6 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.12 9.2 1.2</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.12 9.2 1.2</size></box></geometry>
+          <material><ambient>0.2 0.3 0.6 1</ambient><diffuse>0.3 0.4 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="box_a">
+      <static>true</static>
+      <pose>3.2 4.6 0.5 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.6 0.6 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.6 0.6 1.0</size></box></geometry>
+          <material><ambient>0.7 0.2 0.2 1</ambient><diffuse>0.8 0.3 0.3 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="box_b">
+      <static>true</static>
+      <pose>3.0 -2.2 0.5 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.4 2.4 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.4 2.4 1.0</size></box></geometry>
+          <material><ambient>0.7 0.2 0.2 1</ambient><diffuse>0.8 0.3 0.3 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="cyl_a">
+      <static>true</static>
+      <pose>5.0 -4.4 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><cylinder><radius>0.25</radius><length>1.0</length></cylinder></geometry></collision>
+        <visual name="visual"><geometry><cylinder><radius>0.25</radius><length>1.0</length></cylinder></geometry>
+          <material><ambient>0.60.5 0.1 1</ambient><diffuse>0.7 0.6 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="box_c">
+      <static>true</static>
+      <pose>-3.5 1.5 0.4 0 0 0.0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.5 0.5 0.8</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.5 0.5 0.8</size></box></geometry>
+          <material><ambient>0.7 0.2 0.2 1</ambient><diffuse>0.8 0.3 0.3 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="cyl_b">
+      <static>true</static>
+      <pose>-4.6 -2.0 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><cylinder><radius>0.2</radius><length>0.8</length></cylinder></geometry></collision>
+        <visual name="visual"><geometry><cylinder><radius>0.2</radius><length>0.8</length></cylinder></geometry>
+          <material><ambient>0.60.5 0.1 1</ambient><diffuse>0.7 0.6 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+      <update_rate>20.0</update_rate>
+    </plugin>
+  </world>
+</sdf>
