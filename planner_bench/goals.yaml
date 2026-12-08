@@ -1,0 +1,58 @@
+# 全局路径规划基准实验配置
+# 坐标均为地图 world 坐标系（米）；inflate_radius 为栅格安全膨胀半径。
+defaults:
+  inflate_radius: 0.15
+  grid_repeats: 3        # Dijkstra / A* 计时重复次数，取中位数
+  rrt_iterations: 3000
+  rrt_seeds: 5           # RRT* 随机种子数量，取最低代价成功解
+
+scenarios:
+  - id: acc_A
+    map: src/diffbot_nav/maps/acceptance_15x12.yaml
+    start: [-6.6, -5.2]
+    goal: [6.2, 4.8]
+
+  - id: acc_B
+    map: src/diffbot_nav/maps/acceptance_15x12.yaml
+    start: [-6.6, 5.0]
+    goal: [4.8, -4.6]
+
+  - id: room_A
+    map: src/diffbot_nav/maps/room_map.yaml
+    start: [-3.5, -2.5]
+    goal: [3.5, 2.5]
+
+  - id: room_B
+    map: src/diffbot_nav/maps/room_map.yaml
+    start: [3.3, -2.3]
+    goal: [-3.0, 2.4]
+
+  - id: class_A
+    map: src/diffbot_nav/scenes/classroom/map/classroom.yaml
+    start: [-5.4, 0.0]
+    goal: [5.4, 0.0]
+
+  - id: class_B
+    map: src/diffbot_nav/scenes/classroom/map/classroom.yaml
+    start: [-5.0, -3.8]
+    goal: [4.5, 4.0]
+
+  - id: hotel_A
+    map: src/diffbot_nav/scenes/hotel/map/hotel.yaml
+    start: [-7.4, 0.0]
+    goal: [7.2, 0.0]
+
+  - id: hotel_B
+    map: src/diffbot_nav/scenes/hotel/map/hotel.yaml
+    start: [-6.8, -3.9]
+    goal: [7.0, -0.5]
+
+  - id: rest_A
+    map: src/diffbot_nav/scenes/restaurant/map/restaurant.yaml
+    start: [-6.4, 1.9]
+    goal: [5.3, 3.9]
+
+  - id: rest_B
+    map: src/diffbot_nav/scenes/restaurant/map/restaurant.yaml
+    start: [5.0, -4.0]
+    goal: [-6.2, -1.5]

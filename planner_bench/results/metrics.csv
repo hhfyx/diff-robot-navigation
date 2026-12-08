@@ -1,0 +1,31 @@
+map,scenario,planner,success,path_length_m,smooth_length_m,expansions,time_ms,curvature_sum_rad,waypoints,success_rate,runs,note
+acceptance_15x12,acc_A,Dijkstra,1,17.1179,16.4754,58198,472.301,0.5715,4,1.0,3,median of 3 runs
+acceptance_15x12,acc_A,A*,1,17.1179,16.487,10935,118.163,0.5952,4,1.0,3,median of 3 runs
+acceptance_15x12,acc_A,RRT*,1,16.814,16.5255,1986,619.806,0.6398,4,1.0,5,"best-cost seed 3 of 5, success 5/5"
+acceptance_15x12,acc_B,Dijkstra,1,16.343,15.6045,57649,467.432,1.4914,5,1.0,3,median of 3 runs
+acceptance_15x12,acc_B,A*,1,16.343,15.3653,13465,130.577,1.498,5,1.0,3,median of 3 runs
+acceptance_15x12,acc_B,RRT*,1,15.5005,15.4167,2088,622.552,1.5698,5,1.0,5,"best-cost seed 4 of 5, success 5/5"
+room_map,room_A,Dijkstra,1,9.4518,9.1853,14939,111.342,0.8961,4,1.0,3,median of 3 runs
+room_map,room_A,A*,1,9.4518,9.1038,2896,27.05,0.9179,4,1.0,3,median of 3 runs
+room_map,room_A,RRT*,1,8.8836,8.8687,2002,650.318,0.5957,4,1.0,5,"best-cost seed 4 of 5, success 5/5"
+room_map,room_B,Dijkstra,1,8.2468,7.86,14706,110.33,0.0,2,1.0,3,median of 3 runs
+room_map,room_B,A*,1,8.2468,7.86,1021,9.987,0.0,2,1.0,3,median of 3 runs
+room_map,room_B,RRT*,1,7.8682,7.86,1960,588.419,0.0,2,1.0,5,"best-cost seed 3 of 5, success 5/5"
+classroom,class_A,Dijkstra,1,10.8,10.8,28001,216.666,0.0,2,1.0,3,median of 3 runs
+classroom,class_A,A*,1,10.8,10.8,217,2.208,0.0,2,1.0,3,median of 3 runs
+classroom,class_A,RRT*,1,10.8608,10.8,1511,416.055,0.0,2,1.0,5,"best-cost seed 3 of 5, success 5/5"
+classroom,class_B,Dijkstra,1,13.8146,12.9637,33299,253.133,5.3493,14,1.0,3,median of 3 runs
+classroom,class_B,A*,1,13.8146,13.1391,9031,85.129,6.7505,13,1.0,3,median of 3 runs
+classroom,class_B,RRT*,1,13.9824,13.9234,1521,421.421,6.9773,14,1.0,5,"best-cost seed 4 of 5, success 5/5"
+hotel,hotel_A,Dijkstra,1,14.6,14.6,32772,258.61,0.0,2,1.0,3,median of 3 runs
+hotel,hotel_A,A*,1,14.6,14.6,293,2.939,0.0,2,1.0,3,median of 3 runs
+hotel,hotel_A,RRT*,1,14.702,14.6,1502,457.897,0.0,2,1.0,5,"best-cost seed 3 of 5, success 5/5"
+hotel,hotel_B,Dijkstra,1,15.3119,14.7495,29019,224.754,1.4042,6,1.0,3,median of 3 runs
+hotel,hotel_B,A*,1,15.3119,14.7143,4872,49.325,0.7432,6,1.0,3,median of 3 runs
+hotel,hotel_B,RRT*,1,14.859,14.7555,1552,492.876,1.0798,6,1.0,5,"best-cost seed 0 of 5, success 5/5"
+restaurant,rest_A,Dijkstra,1,12.5284,12.2642,43486,340.626,1.4928,5,1.0,3,median of 3 runs
+restaurant,rest_A,A*,1,12.5284,12.1719,4374,41.712,1.2932,5,1.0,3,median of 3 runs
+restaurant,rest_A,RRT*,1,12.2901,12.0354,2099,662.773,0.5117,5,1.0,5,"best-cost seed 0 of 5, success 5/5"
+restaurant,rest_B,Dijkstra,1,12.2477,11.4665,45012,354.267,1.3489,5,1.0,3,median of 3 runs
+restaurant,rest_B,A*,1,12.2477,11.6055,4547,43.824,1.5092,4,1.0,3,median of 3 runs
+restaurant,rest_B,RRT*,1,11.9915,11.5198,2007,641.74,2.2677,24,1.0,5,"best-cost seed 1 of 5, success 5/5"
