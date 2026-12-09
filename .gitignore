@@ -52,6 +52,10 @@ experiments/
 # 例外：导航验收必需的小地图（164x122，约 20 KB），随代码入库
 !src/diffbot_nav/maps/room_map.pgm
 
+# 例外：全局规划基准的 15x12 m 验收地图（301x242，约 71 KB），随代码入库
+# 来源：worlds/acceptance_15x12.world 建图导出，供 planner_bench 直接复现
+!src/diffbot_nav/maps/acceptance_15x12.pgm
+
 # 例外：三张正式实验场景地图（餐厅/酒店/教室），仅放开这三个 map 目录
 !src/diffbot_nav/scenes/restaurant/map/*.pgm
 !src/diffbot_nav/scenes/hotel/map/*.pgm
