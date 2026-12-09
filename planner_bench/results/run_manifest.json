@@ -1,0 +1,200 @@
+{
+  "generated_at": "2026-12-09T16:16:09",
+  "git": {
+    "commit": "769d8f0406d6b4033bbbf21211fe278b5a424aed",
+    "branch": "main",
+    "dirty": true
+  },
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "1.26.4",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+  },
+  "maps": [
+    {
+      "name": "acceptance_15x12",
+      "yaml": "src/diffbot_nav/maps/acceptance_15x12.yaml",
+      "yaml_sha256": "1c5cdc187cfaa254a215b92d8f6895bdf414d61814a374a8e8f958b553f597b0",
+      "image": "src/diffbot_nav/maps/acceptance_15x12.pgm",
+      "image_sha256": "4bf01d8e5c5c8b864484c44f847a806d784c95c9971c14aba25f29088066b8e1"
+    },
+    {
+      "name": "room_map",
+      "yaml": "src/diffbot_nav/maps/room_map.yaml",
+      "yaml_sha256": "49158e7ef6405a47f5bf41ccf9c2c882663fe1ca7c62010aae0cdb2085d4409b",
+      "image": "src/diffbot_nav/maps/room_map.pgm",
+      "image_sha256": "04304d9f109ae7a76765848176bb1833e09a7dda0c680c359e34a0898e25d88e"
+    },
+    {
+      "name": "classroom",
+      "yaml": "src/diffbot_nav/scenes/classroom/map/classroom.yaml",
+      "yaml_sha256": "031738f7a55ef65c0bb6a8f8751e68f05b6d89e2e7b4e851f34fa89aeea3fb63",
+      "image": "src/diffbot_nav/scenes/classroom/map/classroom.pgm",
+      "image_sha256": "aaa1075356d7309f7e8549d1d1578fd6fd1762d33c9b4d0af2155117877bfb66"
+    },
+    {
+      "name": "hotel",
+      "yaml": "src/diffbot_nav/scenes/hotel/map/hotel.yaml",
+      "yaml_sha256": "d7fddd8a19ae02305fe909e3c19273b24557b19f01acf9d3a7aaf2aee72d5cfb",
+      "image": "src/diffbot_nav/scenes/hotel/map/hotel.pgm",
+      "image_sha256": "719585e72dda2d6bbf240074d50bd9ef76b675a6ec2f2b26030dce370d2c2110"
+    },
+    {
+      "name": "restaurant",
+      "yaml": "src/diffbot_nav/scenes/restaurant/map/restaurant.yaml",
+      "yaml_sha256": "386c65f2d82ec2fc0f5b84c6492ad1e7d84beff38b8e03898f052e895e0ca856",
+      "image": "src/diffbot_nav/scenes/restaurant/map/restaurant.pgm",
+      "image_sha256": "e0d07c8b6241b290114f41d02aa9e4f490fa56cc028e4aa18a05e8aef95370b6"
+    }
+  ],
+  "config": {
+    "inflate_radius": 0.15,
+    "repeats": 10,
+    "seed": 42,
+    "rrt_iterations": 3000,
+    "rrt_step": 0.25,
+    "rrt_goal_bias": 0.1,
+    "rrt_rewire_radius": 0.8,
+    "smoothing": "line-of-sight shortcut + Chaikin(2)",
+    "curvature_step": 0.05,
+    "scenarios": [
+      "acc_A",
+      "acc_B",
+      "room_A",
+      "room_B",
+      "class_A",
+      "class_B",
+      "hotel_A",
+      "hotel_B",
+      "rest_A",
+      "rest_B"
+    ]
+  },
+  "seeds": {
+    "base": 42,
+    "rrt_rule": "base + scenario_index * repeats + run_id",
+    "deterministic": -1
+  },
+  "scenarios": [
+    {
+      "id": "acc_A",
+      "map": "src/diffbot_nav/maps/acceptance_15x12.yaml",
+      "start_used": [
+        -6.605,
+        -5.205
+      ],
+      "goal_used": [
+        6.195000000000001,
+        4.795000000000001
+      ]
+    },
+    {
+      "id": "acc_B",
+      "map": "src/diffbot_nav/maps/acceptance_15x12.yaml",
+      "start_used": [
+        -6.605,
+        4.995
+      ],
+      "goal_used": [
+        4.745,
+        -4.655
+      ]
+    },
+    {
+      "id": "room_A",
+      "map": "src/diffbot_nav/maps/room_map.yaml",
+      "start_used": [
+        -3.5249999999999995,
+        -2.495
+      ],
+      "goal_used": [
+        3.4750000000000005,
+        2.5050000000000003
+      ]
+    },
+    {
+      "id": "room_B",
+      "map": "src/diffbot_nav/maps/room_map.yaml",
+      "start_used": [
+        3.2750000000000004,
+        -2.295
+      ],
+      "goal_used": [
+        -3.0249999999999995,
+        2.4050000000000007
+      ]
+    },
+    {
+      "id": "class_A",
+      "map": "src/diffbot_nav/scenes/classroom/map/classroom.yaml",
+      "start_used": [
+        -5.415,
+        -0.01499999999999968
+      ],
+      "goal_used": [
+        5.385000000000001,
+        -0.01499999999999968
+      ]
+    },
+    {
+      "id": "class_B",
+      "map": "src/diffbot_nav/scenes/classroom/map/classroom.yaml",
+      "start_used": [
+        -5.015000000000001,
+        -3.8149999999999995
+      ],
+      "goal_used": [
+        4.485,
+        3.985000000000001
+      ]
+    },
+    {
+      "id": "hotel_A",
+      "map": "src/diffbot_nav/scenes/hotel/map/hotel.yaml",
+      "start_used": [
+        -7.395,
+        -0.01499999999999968
+      ],
+      "goal_used": [
+        7.205,
+        -0.01499999999999968
+      ]
+    },
+    {
+      "id": "hotel_B",
+      "map": "src/diffbot_nav/scenes/hotel/map/hotel.yaml",
+      "start_used": [
+        -6.795,
+        -3.915
+      ],
+      "goal_used": [
+        7.005000000000001,
+        -0.46499999999999986
+      ]
+    },
+    {
+      "id": "rest_A",
+      "map": "src/diffbot_nav/scenes/restaurant/map/restaurant.yaml",
+      "start_used": [
+        -6.425000000000001,
+        1.8750000000000009
+      ],
+      "goal_used": [
+        5.275,
+        3.875
+      ]
+    },
+    {
+      "id": "rest_B",
+      "map": "src/diffbot_nav/scenes/restaurant/map/restaurant.yaml",
+      "start_used": [
+        4.925000000000001,
+        -4.125
+      ],
+      "goal_used": [
+        -6.175000000000001,
+        -1.5249999999999995
+      ]
+    }
+  ]
+}
