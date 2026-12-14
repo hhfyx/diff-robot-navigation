@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<library path="latched_goal_shim">
+  <class name="latched_goal_shim/LatchedGoalShim"
+         type="latched_goal_shim::LatchedGoalShim"
+         base_class_type="nav2_core::Controller">
+    <description>
+      RotationShim 叠加层：进入终点 xy 容差后闩锁终点朝向旋转，
+      旋转中估计位置漂出容差时不再退出，并可反向退回到容差内。
+    </description>
+  </class>
+</library>

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>latched_goal_shim</name>
+  <version>0.1.0</version>
+  <description>
+    Nav2 局部规划器叠加层：在 RotationShimController（内部 DWB）之外增加
+    "终点朝向闩锁"与"容差丢失时的反向恢复"。只接管终点段，其余周期逐条转发，
+    不修改 diffbot_nav 现有参数、launch、world 与地图。
+  </description>
+
+  <maintainer email="1792472354@qq.com">hhfyx</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>nav2_core</depend>
+  <depend>nav2_util</depend>
+  <depend>nav2_costmap_2d</depend>
+  <depend>nav2_rotation_shim_controller</depend>
+  <depend>pluginlib</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>angles</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
