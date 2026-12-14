@@ -8,6 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patches import Patch
 
 from .grid_map import GridMap
 
@@ -129,5 +130,101 @@ def plot_aggregate(aggregate: Dict[str, dict], out_path: str) -> None:
             ax.annotate(text, (xi, m), textcoords="offset points",
                         xytext=(0, 5), ha="center", fontsize=7.5)
     fig.tight_layout()
+    fig.savefig(out_path)
+    plt.close(fig)
+
+
+# ---------------------------------------------------------------- 箱线图
+def _run_values(rows: Sequence[dict], key: str, planner=None, scenario=None):
+    """取出满足条件的逐次指标值；失败轮次不参与分布。"""
+    vals = []
+    for r in rows:
+        if not r.get("success", True):
+            continue
+        if planner is not None and r["planner"] != planner:
+            continue
+        if scenario is not None and r["scenario"] != scenario:
+            continue
+        vals.append(float(r[key]))
+    return vals
+
+
+def _boxplot(ax, groups, positions, colors, widths):
+    """画一组彩色箱线图，返回箱体补丁列表。"""
+    bp = ax.boxplot(groups, positions=positions, widths=widths,
+                    patch_artist=True, manage_ticks=False, showfliers=True,
+                    flierprops=dict(marker=".", markersize=3,
+                                    markerfacecolor="0.45",
+                                    markeredgecolor="none", alpha=0.55))
+    for patch, color in zip(bp["boxes"], colors):
+        patch.set_facecolor(color)
+        patch.set_alpha(0.85)
+    for med in bp["medians"]:
+        med.set_color("#1a1a1a")
+        med.set_linewidth(1.1)
+    return bp
+
+
+def plot_boxplots(rows: Sequence[dict], out_path: str) -> None:
+    """四指标的跨算法逐次分布箱线图（全部场景的重复轮次汇总）。"""
+    counts = {p: len(_run_values(rows, "time_ms", planner=p)) for p in PLANNERS}
+    fig, axes = plt.subplots(2, 2, figsize=(13, 9), dpi=130)
+    for ax, (key, label, logy) in zip(axes.ravel(), METRICS):
+        groups, positions, colors = [], [], []
+        for i, planner in enumerate(PLANNERS):
+            vals = _run_values(rows, key, planner=planner)
+            if not vals:
+                continue
+            groups.append(vals)
+            positions.append(i + 1)
+            colors.append(COLORS[planner])
+        _boxplot(ax, groups, positions, colors, widths=0.55)
+        ax.set_xticks([i + 1 for i in range(len(PLANNERS))])
+        ax.set_xticklabels(PLANNERS)
+        ax.set_ylabel(label)
+        ax.set_title(label, fontsize=11)
+        if logy:
+            ax.set_yscale("log")
+        ax.grid(axis="y", alpha=0.25)
+    fig.suptitle("Per-run metric distribution (%s)" % ", ".join(
+        "%s n=%d" % (p, counts[p]) for p in PLANNERS), fontsize=12)
+    fig.tight_layout(rect=(0, 0, 1, 0.96))
+    fig.savefig(out_path)
+    plt.close(fig)
+
+
+def plot_boxplots_by_scenario(rows: Sequence[dict], out_path: str) -> None:
+    """四指标按场景分组的箱线图，每场景内并排三种算法。"""
+    scenario_ids: List[str] = []
+    for r in rows:
+        if r["scenario"] not in scenario_ids:
+            scenario_ids.append(r["scenario"])
+    width = 0.26
+    fig, axes = plt.subplots(2, 2, figsize=(20, 11), dpi=130)
+    for ax, (key, label, logy) in zip(axes.ravel(), METRICS):
+        for k, planner in enumerate(PLANNERS):
+            groups, positions = [], []
+            for i, sid in enumerate(scenario_ids):
+                vals = _run_values(rows, key, planner=planner, scenario=sid)
+                if not vals:
+                    continue
+                groups.append(vals)
+                positions.append(i + 1 + (k - 1) * width)
+            if not groups:
+                continue
+            _boxplot(ax, groups, positions, [COLORS[planner]] * len(groups),
+                     widths=width * 0.85)
+        ax.set_xticks(range(1, len(scenario_ids) + 1))
+        ax.set_xticklabels(scenario_ids, rotation=35, ha="right", fontsize=8)
+        ax.set_ylabel(label)
+        ax.set_title(label, fontsize=11)
+        if logy:
+            ax.set_yscale("log")
+        ax.grid(axis="y", alpha=0.25)
+    handles = [Patch(facecolor=COLORS[p], alpha=0.85, label=p) for p in PLANNERS]
+    fig.suptitle("Per-run metric distribution by scenario", fontsize=13, y=0.99)
+    fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.962),
+               ncol=3, frameon=False, fontsize=9)
+    fig.tight_layout(rect=(0, 0, 1, 0.93))
     fig.savefig(out_path)
     plt.close(fig)

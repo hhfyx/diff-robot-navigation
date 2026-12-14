@@ -11,7 +11,7 @@
     results/metrics_summary.csv   每个场景×算法的 mean/std
     results/benchmark.json        完整明细（逐次指标 + 代表路径 + 聚合）
     results/run_manifest.json     复现清单（地图 sha256 / git commit / 参数快照）
-    results/figures/*.png         各场景路径叠加图与指标对比图
+    results/figures/*.png         路径叠加图、指标对比图与逐次分布箱线图
     results/conclusion.md         汇总表与结论（可直接引用到论文）
 """
 
@@ -34,6 +34,7 @@ import yaml
 from planner_bench import astar, dijkstra, metrics, rrt_star
 from planner_bench.grid_map import load_grid_map
 from planner_bench.plotting import (PLANNERS, plot_aggregate,
+                                    plot_boxplots, plot_boxplots_by_scenario,
                                     plot_metric_bars, plot_scenario_paths)
 
 BENCH_DIR = Path(__file__).resolve().parent
@@ -588,6 +589,11 @@ def main() -> int:
                     **{key: s["mean_" + key] for key in CORE_METRICS}},
     } for s in scenario_summaries], str(fig_dir / "metrics_comparison.png"))
     plot_aggregate(aggregate, str(fig_dir / "metrics_summary.png"))
+    flat_runs = [{"scenario": r["scenario"], "planner": r["planner"],
+                  **r["metrics"]} for r in all_runs]
+    plot_boxplots(flat_runs, str(fig_dir / "boxplots_overall.png"))
+    plot_boxplots_by_scenario(flat_runs,
+                              str(fig_dir / "boxplots_by_scenario.png"))
 
     # ------------------------------------------------ 结论
     conclusion = _make_conclusion(aggregate, scenario_summaries, all_runs,
@@ -601,7 +607,7 @@ def main() -> int:
     print("  benchmark.json         完整明细与聚合")
     print("  run_manifest.json      地图 sha256 / git commit / 参数快照")
     print("  conclusion.md          汇总表与结论")
-    print("  figures/               路径叠加图与指标对比图")
+    print("  figures/               路径叠加图、指标对比图与箱线图")
     print("\n" + conclusion)
     return 0
 
