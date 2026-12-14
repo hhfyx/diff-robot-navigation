@@ -1,0 +1,42 @@
+# diffbot_base 实车串口节点参数
+#
+# 标定后需要改的字段只有下面 5 个：
+#   wheel_separation / wheel_radius / counts_per_rev / left_tick_sign / right_tick_sign
+# 其余是链路与安全参数。
+#
+# 单位：m、m/s、rad/s、count/rev。
+# 方向：left_tick_sign/right_tick_sign 只作用于“读数侧”。
+#       前进时某轮 tick 减小 -> 该轮设为 -1；不要改固件或 URDF 来抵消。
+diffbot_base:
+  ros__parameters:
+    # 设备名建议用 udev 固定为 /dev/diffbot（见 README）
+    port: /dev/diffbot
+    baudrate: 115200
+
+    # ---- 标定参数（初值来自三维模型，必须实车复核）----
+    wheel_separation: 0.4223   # 轮距 m
+    wheel_radius: 0.063        # 轮半径 m（固件 board.h 目前是 0.0625）
+    counts_per_rev: 1600.0     # 输出轴每转计数（固件目前 1600，文档怀疑 1188）
+    left_tick_sign: 1.0
+    right_tick_sign: 1.0
+
+    # ---- 坐标系 ----
+    left_wheel_joint: left_wheel_joint
+    right_wheel_joint: right_wheel_joint
+    odom_frame: odom
+    base_frame: base_footprint
+
+    # 实车由 EKF 独占发布 odom -> base_footprint。
+    # 没有 EKF 的首次联调可临时设 true，接 EKF 前必须改回 false。
+    publish_tf: false
+
+    # ---- 链路与安全 ----
+    cmd_timeout: 0.5          # /cmd_vel 超过该时间没更新 -> 下发 V 0 0
+    telemetry_timeout: 1.0    # 超过该时间没收到 T 帧 -> 报错
+    max_linear: 0.4           # 下发前限幅，与仿真一致
+    max_angular: 1.5
+    command_rate: 20.0        # 必须 >= 10 Hz（固件 500 ms 断链保护）
+
+    # ---- 协方差（供 EKF/Nav2 使用；实车实测噪声后可调）----
+    pose_covariance_diagonal: [0.001, 0.001, 0.0, 0.0, 0.0, 0.01]
+    twist_covariance_diagonal: [0.001, 0.0, 0.0, 0.0, 0.0, 0.01]
