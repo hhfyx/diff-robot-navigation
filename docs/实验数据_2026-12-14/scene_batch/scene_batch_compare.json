@@ -1,0 +1,385 @@
+{
+ "batch": {
+  "restaurant": {
+   "label": "餐厅",
+   "runs": 10,
+   "truth_success": 9,
+   "success_rate": 0.9,
+   "nav_success": 10,
+   "false_success": 1,
+   "goal_error": {
+    "n": 10,
+    "mean": 0.248,
+    "std": 0.535,
+    "median": 0.065,
+    "min": 0.049,
+    "max": 1.852,
+    "p95": 1.852
+   },
+   "goal_error_success": {
+    "n": 9,
+    "mean": 0.07,
+    "std": 0.022,
+    "median": 0.062,
+    "min": 0.049,
+    "max": 0.111,
+    "p95": 0.111
+   },
+   "yaw_err_deg": {
+    "n": 10,
+    "mean": 4.58,
+    "std": 0.926,
+    "median": 4.7,
+    "min": 3.3,
+    "max": 6.0,
+    "p95": 6.0
+   },
+   "elapsed_s": {
+    "n": 10,
+    "mean": 98.56,
+    "std": 8.567,
+    "median": 99.25,
+    "min": 86.6,
+    "max": 118.9,
+    "p95": 118.9
+   },
+   "path_m": {
+    "n": 10,
+    "mean": 13.796,
+    "std": 1.921,
+    "median": 13.125,
+    "min": 12.84,
+    "max": 19.52,
+    "p95": 19.52
+   },
+   "min_gap_person": {
+    "n": 10,
+    "mean": 0.58,
+    "std": 0.6,
+    "median": 0.333,
+    "min": -0.013,
+    "max": 1.765,
+    "p95": 1.765
+   },
+   "min_gap_static": {
+    "n": 10,
+    "mean": 0.1,
+    "std": 0.138,
+    "median": 0.153,
+    "min": -0.289,
+    "max": 0.19,
+    "p95": 0.19
+   },
+   "min_gap_furniture": {
+    "n": 10,
+    "mean": 0.087,
+    "std": 0.309,
+    "median": 0.167,
+    "min": -0.477,
+    "max": 0.473,
+    "p95": 0.473
+   },
+   "min_gap_safety": {
+    "n": 10,
+    "mean": 0.067,
+    "std": 0.14,
+    "median": 0.079,
+    "min": -0.289,
+    "max": 0.19,
+    "p95": 0.19
+   },
+   "stall_events": 0,
+   "stall_s": 283.6,
+   "latch": 10,
+   "backup": 1,
+   "failures": [
+    {
+     "run": 9,
+     "false_success": true,
+     "status_code": 4,
+     "reason": null,
+     "goal_error_m": 1.852,
+     "yaw_err_deg": 5.4,
+     "elapsed_s": 118.9,
+     "min_gap_safety_m": -0.289,
+     "latch": 1,
+     "backup": 1
+    }
+   ]
+  },
+  "hotel": {
+   "label": "酒店",
+   "runs": 10,
+   "truth_success": 10,
+   "success_rate": 1.0,
+   "nav_success": 10,
+   "false_success": 0,
+   "goal_error": {
+    "n": 10,
+    "mean": 0.075,
+    "std": 0.021,
+    "median": 0.072,
+    "min": 0.051,
+    "max": 0.128,
+    "p95": 0.128
+   },
+   "goal_error_success": {
+    "n": 10,
+    "mean": 0.075,
+    "std": 0.021,
+    "median": 0.072,
+    "min": 0.051,
+    "max": 0.128,
+    "p95": 0.128
+   },
+   "yaw_err_deg": {
+    "n": 10,
+    "mean": 2.55,
+    "std": 1.701,
+    "median": 2.55,
+    "min": 0.4,
+    "max": 5.2,
+    "p95": 5.2
+   },
+   "elapsed_s": {
+    "n": 10,
+    "mean": 114.84,
+    "std": 17.858,
+    "median": 113.85,
+    "min": 82.4,
+    "max": 149.7,
+    "p95": 149.7
+   },
+   "path_m": {
+    "n": 10,
+    "mean": 16.4,
+    "std": 3.024,
+    "median": 14.91,
+    "min": 14.6,
+    "max": 24.56,
+    "p95": 24.56
+   },
+   "min_gap_person": {
+    "n": 10,
+    "mean": 0.1,
+    "std": 0.158,
+    "median": -0.007,
+    "min": -0.014,
+    "max": 0.463,
+    "p95": 0.463
+   },
+   "min_gap_static": {
+    "n": 10,
+    "mean": 0.15,
+    "std": 0.053,
+    "median": 0.167,
+    "min": 0.039,
+    "max": 0.218,
+    "p95": 0.218
+   },
+   "min_gap_furniture": {
+    "n": 10,
+    "mean": 1.231,
+    "std": 0.062,
+    "median": 1.219,
+    "min": 1.148,
+    "max": 1.334,
+    "p95": 1.334
+   },
+   "min_gap_safety": {
+    "n": 10,
+    "mean": 0.05,
+    "std": 0.085,
+    "median": -0.007,
+    "min": -0.014,
+    "max": 0.218,
+    "p95": 0.218
+   },
+   "stall_events": 0,
+   "stall_s": 337.1,
+   "latch": 5,
+   "backup": 0,
+   "failures": []
+  },
+  "classroom": {
+   "label": "教室",
+   "runs": 10,
+   "truth_success": 6,
+   "success_rate": 0.6,
+   "nav_success": 8,
+   "false_success": 2,
+   "goal_error": {
+    "n": 10,
+    "mean": 1.224,
+    "std": 1.809,
+    "median": 0.074,
+    "min": 0.06,
+    "max": 6.036,
+    "p95": 6.036
+   },
+   "goal_error_success": {
+    "n": 6,
+    "mean": 0.069,
+    "std": 0.005,
+    "median": 0.069,
+    "min": 0.06,
+    "max": 0.075,
+    "p95": 0.075
+   },
+   "yaw_err_deg": {
+    "n": 10,
+    "mean": 10.97,
+    "std": 23.906,
+    "median": 3.9,
+    "min": 0.0,
+    "max": 82.4,
+    "p95": 82.4
+   },
+   "elapsed_s": {
+    "n": 10,
+    "mean": 115.75,
+    "std": 60.887,
+    "median": 94.8,
+    "min": 56.2,
+    "max": 240.0,
+    "p95": 240.0
+   },
+   "path_m": {
+    "n": 10,
+    "mean": 13.287,
+    "std": 3.256,
+    "median": 11.825,
+    "min": 10.1,
+    "max": 19.18,
+    "p95": 19.18
+   },
+   "min_gap_person": {
+    "n": 10,
+    "mean": 0.535,
+    "std": 0.746,
+    "median": 0.09,
+    "min": -0.014,
+    "max": 2.17,
+    "p95": 2.17
+   },
+   "min_gap_static": {
+    "n": 10,
+    "mean": 0.086,
+    "std": 0.132,
+    "median": 0.065,
+    "min": -0.111,
+    "max": 0.292,
+    "p95": 0.292
+   },
+   "min_gap_furniture": {
+    "n": 10,
+    "mean": 1.249,
+    "std": 0.531,
+    "median": 1.47,
+    "min": -0.289,
+    "max": 1.552,
+    "p95": 1.552
+   },
+   "min_gap_safety": {
+    "n": 10,
+    "mean": 0.071,
+    "std": 0.136,
+    "median": -0.004,
+    "min": -0.111,
+    "max": 0.292,
+    "p95": 0.292
+   },
+   "stall_events": 7,
+   "stall_s": 457.1,
+   "latch": 5,
+   "backup": 2,
+   "failures": [
+    {
+     "run": 3,
+     "false_success": true,
+     "status_code": 4,
+     "reason": null,
+     "goal_error_m": 1.843,
+     "yaw_err_deg": 3.8,
+     "elapsed_s": 112.7,
+     "min_gap_safety_m": -0.002,
+     "latch": 1,
+     "backup": 0
+    },
+    {
+     "run": 5,
+     "false_success": false,
+     "status_code": -1,
+     "reason": "timeout 240s",
+     "goal_error_m": 2.106,
+     "yaw_err_deg": 82.4,
+     "elapsed_s": 240.0,
+     "min_gap_safety_m": -0.111,
+     "latch": 1,
+     "backup": 2
+    },
+    {
+     "run": 6,
+     "false_success": false,
+     "status_code": 6,
+     "reason": null,
+     "goal_error_m": 6.036,
+     "yaw_err_deg": 7.1,
+     "elapsed_s": 135.4,
+     "min_gap_safety_m": -0.026,
+     "latch": 0,
+     "backup": 0
+    },
+    {
+     "run": 8,
+     "false_success": true,
+     "status_code": 4,
+     "reason": null,
+     "goal_error_m": 1.848,
+     "yaw_err_deg": 0.4,
+     "elapsed_s": 214.8,
+     "min_gap_safety_m": -0.006,
+     "latch": 0,
+     "backup": 0
+    }
+   ]
+  }
+ },
+ "history_rpp_rand2": {
+  "restaurant": {
+   "runs": 5,
+   "success": 5,
+   "success_rate": 1.0,
+   "goal_error_m_mean": 0.072,
+   "goal_error_m_max": 0.084,
+   "goal_yaw_err_deg_max": 5.3,
+   "truth_path_m_mean": 14.67,
+   "elapsed_sim_s_mean": 104.0,
+   "amcl_err_final_m_mean": 0.036,
+   "recoveries": 0,
+   "collision_events_total": 177,
+   "collision_runs": 2,
+   "overall_min_gap_m_min": -0.402,
+   "stall_events_total": 12,
+   "truth_reached": 5
+  },
+  "hotel": {
+   "runs": 5,
+   "success": 5,
+   "success_rate": 1.0,
+   "goal_error_m_mean": 0.066,
+   "goal_error_m_max": 0.081,
+   "goal_yaw_err_deg_max": 4.9,
+   "truth_path_m_mean": 16.43,
+   "elapsed_sim_s_mean": 87.0,
+   "amcl_err_final_m_mean": 0.023,
+   "recoveries": 0,
+   "collision_events_total": 318,
+   "collision_runs": 3,
+   "overall_min_gap_m_min": -0.015,
+   "stall_events_total": 3,
+   "truth_reached": 5
+  },
+  "classroom": null
+ }
+}

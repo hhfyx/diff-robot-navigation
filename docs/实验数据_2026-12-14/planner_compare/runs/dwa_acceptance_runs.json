@@ -1,0 +1,160 @@
+{
+ "aggregate": {
+  "runs": 5,
+  "success": 2,
+  "success_rate": 0.4,
+  "goal_error_m_mean": 0.086,
+  "goal_error_m_max": 0.126,
+  "goal_yaw_err_deg_max": 5.2,
+  "truth_path_m_mean": 20.42,
+  "elapsed_sim_s_mean": 112.8,
+  "amcl_err_final_m_mean": 0.049,
+  "min_static_gap_m_min": 0.085,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.5,
+  "recoveries": 0,
+  "truth_reached": 3
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.736057320154211,
+    -3.0474989244777335,
+    1.5258058636738239
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.144,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    6.269,
+    1.165
+   ],
+   "truth_path_m": 23.81,
+   "goal_error_m": 0.047,
+   "goal_yaw_err_deg": 5.2,
+   "amcl_err_max_m": 0.094,
+   "amcl_err_final_m": 0.055,
+   "elapsed_sim_s": 99.4,
+   "run": 1
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.777678926185118,
+    -2.9763528785835986,
+    1.6061398974845822
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.118,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    6.275,
+    1.278
+   ],
+   "truth_path_m": 24.71,
+   "goal_error_m": 0.082,
+   "goal_yaw_err_deg": 14.8,
+   "amcl_err_max_m": 13.648,
+   "amcl_err_final_m": 0.049,
+   "elapsed_sim_s": 240.0,
+   "run": 2
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.710782043229515,
+    -3.0413061167370583,
+    1.555184363937054
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.104,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    6.808,
+    1.323
+   ],
+   "truth_path_m": 19.91,
+   "goal_error_m": 0.523,
+   "goal_yaw_err_deg": 92.8,
+   "amcl_err_max_m": 13.64,
+   "amcl_err_final_m": 0.033,
+   "elapsed_sim_s": 240.0,
+   "run": 3
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.797020278056193,
+    -3.0281362025196397,
+    1.5718710576206725
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.086,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    6.54,
+    0.679
+   ],
+   "truth_path_m": 18.43,
+   "goal_error_m": 0.574,
+   "goal_yaw_err_deg": 129.1,
+   "amcl_err_max_m": 14.255,
+   "amcl_err_final_m": 0.031,
+   "elapsed_sim_s": 240.0,
+   "run": 4
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.7973464030316135,
+    -3.0301162349313353,
+    1.6007768875559045
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.085,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    6.383,
+    1.105
+   ],
+   "truth_path_m": 17.04,
+   "goal_error_m": 0.126,
+   "goal_yaw_err_deg": 2.8,
+   "amcl_err_max_m": 13.811,
+   "amcl_err_final_m": 0.042,
+   "elapsed_sim_s": 126.2,
+   "run": 5
+  }
+ ]
+}

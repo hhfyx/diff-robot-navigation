@@ -1,0 +1,403 @@
+{
+ "threshold_m": 0.25,
+ "runs": [
+  {
+   "tag": "TEB",
+   "set": "A(首轮)",
+   "run": 1,
+   "success": true,
+   "goal_error_m": 0.053,
+   "goal_yaw_err_deg": 5.3,
+   "elapsed_sim_s": 58.8,
+   "amcl_err_max_m": 0.079,
+   "amcl_err_final_m": 0.036,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 2.812,
+     "t": 38.2,
+     "t_rel": 2.2,
+     "amcl_err_m": 0.026
+    },
+    "person_b": {
+     "min_gap_m": 3.954,
+     "t": 68.7,
+     "t_rel": 32.7,
+     "amcl_err_m": 0.069
+    },
+    "person_c": {
+     "min_gap_m": 4.298,
+     "t": 79.6,
+     "t_rel": 43.6,
+     "amcl_err_m": 0.049
+    },
+    "person_d": {
+     "min_gap_m": 4.443,
+     "t": 78.2,
+     "t_rel": 42.2,
+     "amcl_err_m": 0.055
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "A(首轮)",
+   "run": 2,
+   "success": true,
+   "goal_error_m": 0.036,
+   "goal_yaw_err_deg": 5.2,
+   "elapsed_sim_s": 61.5,
+   "amcl_err_max_m": 0.11,
+   "amcl_err_final_m": 0.026,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 2.947,
+     "t": 130.8,
+     "t_rel": 36.1,
+     "amcl_err_m": 0.058
+    },
+    "person_b": {
+     "min_gap_m": 0.637,
+     "t": 107.0,
+     "t_rel": 12.3,
+     "amcl_err_m": 0.032
+    },
+    "person_c": {
+     "min_gap_m": 0.18,
+     "t": 109.6,
+     "t_rel": 14.9,
+     "amcl_err_m": 0.035
+    },
+    "person_d": {
+     "min_gap_m": 0.88,
+     "t": 122.0,
+     "t_rel": 27.3,
+     "amcl_err_m": 0.058
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "A(首轮)",
+   "run": 3,
+   "success": true,
+   "goal_error_m": 1.646,
+   "goal_yaw_err_deg": 4.1,
+   "elapsed_sim_s": 95.1,
+   "amcl_err_max_m": 1.902,
+   "amcl_err_final_m": 1.619,
+   "contacts": [
+    {
+     "model": "person_b",
+     "t": 185.8,
+     "t_rel": 29.6,
+     "gap_m": -0.003,
+     "amcl_err_m": 0.072,
+     "cause": "true_close_pass"
+    }
+   ],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 0.134,
+     "t": 199.7,
+     "t_rel": 43.5,
+     "amcl_err_m": 1.282
+    },
+    "person_b": {
+     "min_gap_m": -0.013,
+     "t": 186.2,
+     "t_rel": 30.0,
+     "amcl_err_m": 0.096
+    },
+    "person_c": {
+     "min_gap_m": 2.907,
+     "t": 217.0,
+     "t_rel": 60.8,
+     "amcl_err_m": 1.795
+    },
+    "person_d": {
+     "min_gap_m": 0.199,
+     "t": 171.4,
+     "t_rel": 15.2,
+     "amcl_err_m": 0.052
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "A(首轮)",
+   "run": 4,
+   "success": true,
+   "goal_error_m": 0.049,
+   "goal_yaw_err_deg": 5.0,
+   "elapsed_sim_s": 55.8,
+   "amcl_err_max_m": 0.088,
+   "amcl_err_final_m": 0.022,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 2.069,
+     "t": 273.3,
+     "t_rel": 22.0,
+     "amcl_err_m": 0.042
+    },
+    "person_b": {
+     "min_gap_m": 3.099,
+     "t": 261.8,
+     "t_rel": 10.5,
+     "amcl_err_m": 0.039
+    },
+    "person_c": {
+     "min_gap_m": 2.667,
+     "t": 261.8,
+     "t_rel": 10.5,
+     "amcl_err_m": 0.039
+    },
+    "person_d": {
+     "min_gap_m": 2.463,
+     "t": 271.8,
+     "t_rel": 20.5,
+     "amcl_err_m": 0.052
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "A(首轮)",
+   "run": 5,
+   "success": true,
+   "goal_error_m": 0.041,
+   "goal_yaw_err_deg": 5.8,
+   "elapsed_sim_s": 58.0,
+   "amcl_err_max_m": 0.086,
+   "amcl_err_final_m": 0.009,
+   "contacts": [
+    {
+     "model": "person_a",
+     "t": 345.9,
+     "t_rel": 38.8,
+     "gap_m": -0.007,
+     "amcl_err_m": 0.042,
+     "cause": "true_close_pass"
+    }
+   ],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": -0.013,
+     "t": 346.2,
+     "t_rel": 39.1,
+     "amcl_err_m": 0.03
+    },
+    "person_b": {
+     "min_gap_m": 0.43,
+     "t": 346.4,
+     "t_rel": 39.3,
+     "amcl_err_m": 0.035
+    },
+    "person_c": {
+     "min_gap_m": 4.875,
+     "t": 334.2,
+     "t_rel": 27.1,
+     "amcl_err_m": 0.043
+    },
+    "person_d": {
+     "min_gap_m": 3.58,
+     "t": 345.7,
+     "t_rel": 38.6,
+     "amcl_err_m": 0.036
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "B(重跑)",
+   "run": 1,
+   "success": true,
+   "goal_error_m": 0.036,
+   "goal_yaw_err_deg": 4.4,
+   "elapsed_sim_s": 55.4,
+   "amcl_err_max_m": 0.081,
+   "amcl_err_final_m": 0.014,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 2.921,
+     "t": 37.8,
+     "t_rel": 2.3,
+     "amcl_err_m": 0.031
+    },
+    "person_b": {
+     "min_gap_m": 3.516,
+     "t": 63.9,
+     "t_rel": 28.4,
+     "amcl_err_m": 0.05
+    },
+    "person_c": {
+     "min_gap_m": 3.265,
+     "t": 65.7,
+     "t_rel": 30.2,
+     "amcl_err_m": 0.07
+    },
+    "person_d": {
+     "min_gap_m": 2.14,
+     "t": 64.6,
+     "t_rel": 29.1,
+     "amcl_err_m": 0.049
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "B(重跑)",
+   "run": 2,
+   "success": true,
+   "goal_error_m": 0.028,
+   "goal_yaw_err_deg": 5.4,
+   "elapsed_sim_s": 55.8,
+   "amcl_err_max_m": 0.087,
+   "amcl_err_final_m": 0.012,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 0.044,
+     "t": 109.8,
+     "t_rel": 19.0,
+     "amcl_err_m": 0.048
+    },
+    "person_b": {
+     "min_gap_m": 0.324,
+     "t": 100.5,
+     "t_rel": 9.7,
+     "amcl_err_m": 0.054
+    },
+    "person_c": {
+     "min_gap_m": 4.708,
+     "t": 114.2,
+     "t_rel": 23.4,
+     "amcl_err_m": 0.06
+    },
+    "person_d": {
+     "min_gap_m": 0.605,
+     "t": 113.4,
+     "t_rel": 22.6,
+     "amcl_err_m": 0.056
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "B(重跑)",
+   "run": 3,
+   "success": true,
+   "goal_error_m": 0.043,
+   "goal_yaw_err_deg": 4.3,
+   "elapsed_sim_s": 55.6,
+   "amcl_err_max_m": 0.085,
+   "amcl_err_final_m": 0.02,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 0.655,
+     "t": 153.3,
+     "t_rel": 6.7,
+     "amcl_err_m": 0.041
+    },
+    "person_b": {
+     "min_gap_m": 0.804,
+     "t": 146.6,
+     "t_rel": 0.0,
+     "amcl_err_m": 0.025
+    },
+    "person_c": {
+     "min_gap_m": 0.479,
+     "t": 171.7,
+     "t_rel": 25.1,
+     "amcl_err_m": 0.037
+    },
+    "person_d": {
+     "min_gap_m": 1.29,
+     "t": 151.0,
+     "t_rel": 4.4,
+     "amcl_err_m": 0.028
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "B(重跑)",
+   "run": 4,
+   "success": true,
+   "goal_error_m": 0.048,
+   "goal_yaw_err_deg": 4.7,
+   "elapsed_sim_s": 61.3,
+   "amcl_err_max_m": 0.079,
+   "amcl_err_final_m": 0.026,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 0.829,
+     "t": 248.6,
+     "t_rel": 46.4,
+     "amcl_err_m": 0.067
+    },
+    "person_b": {
+     "min_gap_m": 0.358,
+     "t": 222.6,
+     "t_rel": 20.4,
+     "amcl_err_m": 0.038
+    },
+    "person_c": {
+     "min_gap_m": 2.049,
+     "t": 243.2,
+     "t_rel": 41.0,
+     "amcl_err_m": 0.057
+    },
+    "person_d": {
+     "min_gap_m": 0.225,
+     "t": 216.2,
+     "t_rel": 14.0,
+     "amcl_err_m": 0.051
+    }
+   }
+  },
+  {
+   "tag": "TEB",
+   "set": "B(重跑)",
+   "run": 5,
+   "success": true,
+   "goal_error_m": 0.04,
+   "goal_yaw_err_deg": 4.6,
+   "elapsed_sim_s": 71.7,
+   "amcl_err_max_m": 0.152,
+   "amcl_err_final_m": 0.017,
+   "contacts": [],
+   "people_min": {
+    "person_a": {
+     "min_gap_m": 0.005,
+     "t": 286.7,
+     "t_rel": 23.2,
+     "amcl_err_m": 0.039
+    },
+    "person_b": {
+     "min_gap_m": 0.299,
+     "t": 294.3,
+     "t_rel": 30.8,
+     "amcl_err_m": 0.047
+    },
+    "person_c": {
+     "min_gap_m": 0.542,
+     "t": 291.4,
+     "t_rel": 27.9,
+     "amcl_err_m": 0.055
+    },
+    "person_d": {
+     "min_gap_m": 3.902,
+     "t": 286.3,
+     "t_rel": 22.8,
+     "amcl_err_m": 0.032
+    }
+   }
+  }
+ ]
+}

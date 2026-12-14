@@ -1,0 +1,1815 @@
+{
+ "aggregate": {
+  "runs": 10,
+  "success": 6,
+  "success_rate": 0.6,
+  "truth_success": 6,
+  "nav_success": 8,
+  "false_success": 2,
+  "goal_error_m_mean": 0.069,
+  "goal_error_m_max": 0.075,
+  "goal_yaw_err_deg_max": 4.6,
+  "truth_path_m_mean": 12.06,
+  "elapsed_sim_s_mean": 75.8,
+  "amcl_err_final_m_mean": 0.032,
+  "min_static_gap_m_min": -0.111,
+  "min_gap_person_m_min": -0.014,
+  "min_gap_furniture_m_min": -0.289,
+  "min_gap_safety_m_min": -0.111,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.5,
+  "latch_triggers_total": 5,
+  "backup_triggers_total": 2,
+  "recoveries": 0,
+  "collision_events_total": 788,
+  "collision_runs": 6,
+  "overall_min_gap_m_min": -0.289,
+  "stall_events_total": 7,
+  "stall_total_s_total": 457.1,
+  "truth_reached": 6
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.386057320154212,
+    -0.04749892447773331,
+    -0.04499413632617615
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.27,
+   "min_gap_person_m": 1.649,
+   "min_gap_furniture_m": 1.552,
+   "min_gap_safety_m": 0.27,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    5.337,
+    -0.042
+   ],
+   "truth_path_m": 16.14,
+   "goal_error_m": 0.075,
+   "goal_yaw_err_deg": 0.0,
+   "amcl_err_max_m": 0.057,
+   "amcl_err_final_m": 0.025,
+   "elapsed_sim_s": 62.4,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 1.649,
+      "min_center_dist_m": 2.178
+     },
+     "student_rear": {
+      "min_gap_m": 3.333,
+      "min_center_dist_m": 3.799
+     },
+     "chair_m1": {
+      "min_gap_m": 1.552,
+      "min_center_dist_m": 1.983
+     },
+     "chair_m2": {
+      "min_gap_m": 1.585,
+      "min_center_dist_m": 2.016
+     }
+    },
+    "overall_min_gap_m": 1.552,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 14.1
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 1,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.057,
+    "final_dev_m": 0.029,
+    "final_row_m": 0.025,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.427678926185118,
+    0.02364712141640124,
+    0.03533989748458227
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.292,
+   "min_gap_person_m": 0.693,
+   "min_gap_furniture_m": 1.535,
+   "min_gap_safety_m": 0.292,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.33,
+    -0.024
+   ],
+   "truth_path_m": 10.76,
+   "goal_error_m": 0.074,
+   "goal_yaw_err_deg": 0.4,
+   "amcl_err_max_m": 10.753,
+   "amcl_err_final_m": 0.033,
+   "elapsed_sim_s": 56.2,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 1.477,
+      "min_center_dist_m": 1.983
+     },
+     "student_rear": {
+      "min_gap_m": 0.693,
+      "min_center_dist_m": 1.155
+     },
+     "chair_m1": {
+      "min_gap_m": 1.535,
+      "min_center_dist_m": 1.965
+     },
+     "chair_m2": {
+      "min_gap_m": 1.604,
+      "min_center_dist_m": 2.035
+     }
+    },
+    "overall_min_gap_m": 0.693,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 6.7
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 2,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.059,
+    "final_dev_m": 0.038,
+    "final_row_m": 0.034,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.3607820432295155,
+    -0.04130611673705839,
+    -0.015615636062945915
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.015,
+   "min_gap_person_m": -0.002,
+   "min_gap_furniture_m": 1.544,
+   "min_gap_safety_m": -0.002,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    3.557,
+    0.011
+   ],
+   "truth_path_m": 12.62,
+   "goal_error_m": 1.843,
+   "goal_yaw_err_deg": 3.8,
+   "amcl_err_max_m": 10.67,
+   "amcl_err_final_m": 1.769,
+   "elapsed_sim_s": 112.7,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": -0.002,
+      "min_center_dist_m": 0.445
+     },
+     "student_rear": {
+      "min_gap_m": 2.122,
+      "min_center_dist_m": 2.653
+     },
+     "chair_m1": {
+      "min_gap_m": 3.318,
+      "min_center_dist_m": 3.811
+     },
+     "chair_m2": {
+      "min_gap_m": 1.544,
+      "min_center_dist_m": 2.042
+     }
+    },
+    "overall_min_gap_m": -0.002,
+    "collision_events": 25,
+    "collision_models": [
+     "student_main"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 40.6
+   },
+   "nav_success": true,
+   "truth_success": false,
+   "false_success": true,
+   "truth_reached_0.15m": false,
+   "run": 3,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.089 yaw_err=0.222 remaining=0.091",
+    "LATCH_ALIGNED dist=0.074 yaw_err=0.067"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 1.805,
+    "final_dev_m": 1.756,
+    "final_row_m": 1.769,
+    "over_0_5_s": 96.2,
+    "over_1_0_s": 93.8,
+    "drift_onset_s": 11.6,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      9.6,
+      -3.11,
+      -0.099,
+      0.124
+     ],
+     [
+      9.7,
+      -3.126,
+      -0.105,
+      0.14
+     ],
+     [
+      9.8,
+      -3.144,
+      -0.11,
+      0.156
+     ],
+     [
+      9.9,
+      -3.163,
+      -0.113,
+      0.162
+     ],
+     [
+      10.0,
+      -3.184,
+      -0.114,
+      0.182
+     ],
+     [
+      10.1,
+      -3.195,
+      -0.114,
+      0.186
+     ],
+     [
+      10.2,
+      -3.217,
+      -0.114,
+      0.202
+     ],
+     [
+      10.3,
+      -3.251,
+      -0.116,
+      0.228
+     ],
+     [
+      10.4,
+      -3.262,
+      -0.116,
+      0.233
+     ],
+     [
+      10.5,
+      -3.294,
+      -0.118,
+      0.263
+     ],
+     [
+      10.6,
+      -3.305,
+      -0.119,
+      0.274
+     ],
+     [
+      10.7,
+      -3.337,
+      -0.121,
+      0.301
+     ],
+     [
+      10.8,
+      -3.358,
+      -0.122,
+      0.317
+     ],
+     [
+      10.9,
+      -3.368,
+      -0.123,
+      0.328
+     ],
+     [
+      11.0,
+      -3.389,
+      -0.122,
+      0.355
+     ],
+     [
+      11.1,
+      -3.421,
+      -0.121,
+      0.399
+     ],
+     [
+      11.2,
+      -3.442,
+      -0.119,
+      0.424
+     ],
+     [
+      11.3,
+      -3.463,
+      -0.119,
+      0.445
+     ],
+     [
+      11.4,
+      -3.474,
+      -0.12,
+      0.455
+     ],
+     [
+      11.5,
+      -3.507,
+      -0.122,
+      0.484
+     ],
+     [
+      11.6,
+      -3.529,
+      -0.123,
+      0.504
+     ],
+     [
+      11.7,
+      -3.55,
+      -0.124,
+      0.518
+     ],
+     [
+      11.8,
+      -3.56,
+      -0.124,
+      0.528
+     ],
+     [
+      11.9,
+      -3.592,
+      -0.126,
+      0.559
+     ],
+     [
+      12.0,
+      -3.603,
+      -0.126,
+      0.57
+     ],
+     [
+      12.1,
+      -3.636,
+      -0.126,
+      0.605
+     ],
+     [
+      12.2,
+      -3.647,
+      -0.126,
+      0.619
+     ],
+     [
+      12.3,
+      -3.68,
+      -0.127,
+      0.654
+     ],
+     [
+      12.4,
+      -3.702,
+      -0.127,
+      0.681
+     ],
+     [
+      12.5,
+      -3.724,
+      -0.127,
+      0.705
+     ],
+     [
+      12.6,
+      -3.745,
+      -0.128,
+      0.726
+     ],
+     [
+      12.7,
+      -3.766,
+      -0.129,
+      0.742
+     ],
+     [
+      12.8,
+      -3.786,
+      -0.13,
+      0.764
+     ],
+     [
+      12.9,
+      -3.808,
+      -0.131,
+      0.785
+     ],
+     [
+      13.0,
+      -3.83,
+      -0.131,
+      0.81
+     ],
+     [
+      13.1,
+      -3.851,
+      -0.131,
+      0.831
+     ],
+     [
+      13.2,
+      -3.862,
+      -0.132,
+      0.843
+     ],
+     [
+      13.3,
+      -3.885,
+      -0.132,
+      0.866
+     ],
+     [
+      13.4,
+      -3.907,
+      -0.133,
+      0.889
+     ],
+     [
+      13.5,
+      -3.937,
+      -0.133,
+      0.919
+     ],
+     [
+      13.6,
+      -3.956,
+      -0.134,
+      0.939
+     ]
+    ]
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.447020278056193,
+    -0.028136202519639664,
+    0.001071057620672472
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": -0.044,
+   "min_gap_person_m": -0.014,
+   "min_gap_furniture_m": 1.217,
+   "min_gap_safety_m": -0.044,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.355,
+    -0.047
+   ],
+   "truth_path_m": 12.86,
+   "goal_error_m": 0.065,
+   "goal_yaw_err_deg": 4.0,
+   "amcl_err_max_m": 10.773,
+   "amcl_err_final_m": 0.025,
+   "elapsed_sim_s": 111.1,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 1.921,
+      "min_center_dist_m": 2.436
+     },
+     "student_rear": {
+      "min_gap_m": -0.014,
+      "min_center_dist_m": 0.479
+     },
+     "chair_m1": {
+      "min_gap_m": 1.618,
+      "min_center_dist_m": 2.052
+     },
+     "chair_m2": {
+      "min_gap_m": 1.217,
+      "min_center_dist_m": 1.805
+     }
+    },
+    "overall_min_gap_m": -0.014,
+    "collision_events": 54,
+    "collision_models": [
+     "student_rear"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 39.3
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 4,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=10.847",
+    "LATCH_START dist=0.095 yaw_err=-0.478 remaining=0.107",
+    "LATCH_ALIGNED dist=0.085 yaw_err=-0.051"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.298,
+    "final_dev_m": 0.026,
+    "final_row_m": 0.025,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "status_code": -1,
+   "start": [
+    -5.447346403031614,
+    -0.030116234931335154,
+    0.029976887555904635
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": -0.111,
+   "min_gap_person_m": -0.007,
+   "min_gap_furniture_m": 1.123,
+   "min_gap_safety_m": -0.111,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    3.294,
+    -0.014
+   ],
+   "truth_path_m": 18.61,
+   "goal_error_m": 2.106,
+   "goal_yaw_err_deg": 82.4,
+   "amcl_err_max_m": 10.78,
+   "amcl_err_final_m": 1.757,
+   "elapsed_sim_s": 240.0,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": -0.003,
+      "min_center_dist_m": 0.446
+     },
+     "student_rear": {
+      "min_gap_m": -0.007,
+      "min_center_dist_m": 0.445
+     },
+     "chair_m1": {
+      "min_gap_m": 1.565,
+      "min_center_dist_m": 2.034
+     },
+     "chair_m2": {
+      "min_gap_m": 1.123,
+      "min_center_dist_m": 1.634
+     }
+    },
+    "overall_min_gap_m": -0.007,
+    "collision_events": 138,
+    "collision_models": [
+     "student_main",
+     "student_rear"
+    ],
+    "stall_events": 3,
+    "stall_total_s": 118.9
+   },
+   "nav_success": false,
+   "truth_success": false,
+   "false_success": false,
+   "truth_reached_0.15m": false,
+   "run": 5,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 2,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=10.847",
+    "LATCH_START dist=0.100 yaw_err=-2.431 remaining=0.085",
+    "LATCH_BACKUP dist=0.106",
+    "LATCH_BACKUP_ABORT dist=0.150 start=0.106"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 2.061,
+    "final_dev_m": 1.765,
+    "final_row_m": 1.757,
+    "over_0_5_s": 166.7,
+    "over_1_0_s": 164.6,
+    "drift_onset_s": 68.4,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      66.4,
+      3.558,
+      -0.025,
+      0.239
+     ],
+     [
+      66.5,
+      3.541,
+      -0.032,
+      0.248
+     ],
+     [
+      66.6,
+      3.523,
+      -0.038,
+      0.258
+     ],
+     [
+      66.7,
+      3.504,
+      -0.045,
+      0.266
+     ],
+     [
+      66.8,
+      3.486,
+      -0.051,
+      0.271
+     ],
+     [
+      66.9,
+      3.467,
+      -0.058,
+      0.276
+     ],
+     [
+      67.0,
+      3.448,
+      -0.063,
+      0.282
+     ],
+     [
+      67.1,
+      3.429,
+      -0.069,
+      0.288
+     ],
+     [
+      67.2,
+      3.407,
+      -0.072,
+      0.294
+     ],
+     [
+      67.3,
+      3.384,
+      -0.07,
+      0.317
+     ],
+     [
+      67.4,
+      3.348,
+      -0.067,
+      0.348
+     ],
+     [
+      67.5,
+      3.336,
+      -0.066,
+      0.36
+     ],
+     [
+      67.6,
+      3.312,
+      -0.065,
+      0.367
+     ],
+     [
+      67.7,
+      3.288,
+      -0.063,
+      0.379
+     ],
+     [
+      67.8,
+      3.265,
+      -0.062,
+      0.389
+     ],
+     [
+      67.9,
+      3.243,
+      -0.061,
+      0.402
+     ],
+     [
+      68.0,
+      3.22,
+      -0.061,
+      0.417
+     ],
+     [
+      68.1,
+      3.195,
+      -0.062,
+      0.434
+     ],
+     [
+      68.2,
+      3.17,
+      -0.062,
+      0.455
+     ],
+     [
+      68.3,
+      3.146,
+      -0.061,
+      0.478
+     ],
+     [
+      68.4,
+      3.121,
+      -0.061,
+      0.502
+     ],
+     [
+      68.5,
+      3.096,
+      -0.06,
+      0.526
+     ],
+     [
+      68.6,
+      3.056,
+      -0.059,
+      0.572
+     ],
+     [
+      68.7,
+      3.043,
+      -0.06,
+      0.585
+     ],
+     [
+      68.8,
+      3.019,
+      -0.06,
+      0.609
+     ],
+     [
+      68.9,
+      2.995,
+      -0.06,
+      0.627
+     ],
+     [
+      69.0,
+      2.97,
+      -0.061,
+      0.651
+     ],
+     [
+      69.1,
+      2.946,
+      -0.063,
+      0.676
+     ],
+     [
+      69.2,
+      2.922,
+      -0.064,
+      0.7
+     ],
+     [
+      69.3,
+      2.899,
+      -0.065,
+      0.723
+     ],
+     [
+      69.4,
+      2.875,
+      -0.066,
+      0.747
+     ],
+     [
+      69.5,
+      2.851,
+      -0.068,
+      0.771
+     ],
+     [
+      69.6,
+      2.828,
+      -0.069,
+      0.794
+     ],
+     [
+      69.7,
+      2.804,
+      -0.07,
+      0.818
+     ],
+     [
+      69.8,
+      2.78,
+      -0.071,
+      0.843
+     ],
+     [
+      69.9,
+      2.755,
+      -0.072,
+      0.868
+     ],
+     [
+      70.0,
+      2.717,
+      -0.073,
+      0.909
+     ],
+     [
+      70.1,
+      2.704,
+      -0.073,
+      0.922
+     ],
+     [
+      70.2,
+      2.667,
+      -0.074,
+      0.96
+     ],
+     [
+      70.3,
+      2.655,
+      -0.074,
+      0.972
+     ],
+     [
+      70.4,
+      2.631,
+      -0.075,
+      0.996
+     ]
+    ]
+   }
+  },
+  {
+   "success": false,
+   "status_code": 6,
+   "start": [
+    -5.395505851939679,
+    -0.027955937795930332,
+    0.017853136775181744
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": -0.026,
+   "min_gap_person_m": 0.182,
+   "min_gap_furniture_m": -0.289,
+   "min_gap_safety_m": -0.026,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    1.036,
+    4.17
+   ],
+   "truth_path_m": 10.1,
+   "goal_error_m": 6.036,
+   "goal_yaw_err_deg": 7.1,
+   "amcl_err_max_m": 67.246,
+   "amcl_err_final_m": 10.43,
+   "elapsed_sim_s": 135.4,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 0.182,
+      "min_center_dist_m": 0.713
+     },
+     "student_rear": {
+      "min_gap_m": 3.549,
+      "min_center_dist_m": 4.03
+     },
+     "chair_m1": {
+      "min_gap_m": 5.965,
+      "min_center_dist_m": 6.514
+     },
+     "chair_m2": {
+      "min_gap_m": -0.289,
+      "min_center_dist_m": 0.238
+     }
+    },
+    "overall_min_gap_m": -0.289,
+    "collision_events": 416,
+    "collision_models": [
+     "chair_m2"
+    ],
+    "stall_events": 2,
+    "stall_total_s": 81.3
+   },
+   "nav_success": false,
+   "truth_success": false,
+   "false_success": false,
+   "truth_reached_0.15m": false,
+   "run": 6,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 67.246,
+    "final_dev_m": 7.186,
+    "final_row_m": 10.43,
+    "over_0_5_s": 45.1,
+    "over_1_0_s": 45.1,
+    "drift_onset_s": 85.4,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      83.4,
+      1.067,
+      3.863,
+      0.034
+     ],
+     [
+      83.5,
+      1.067,
+      3.863,
+      0.034
+     ],
+     [
+      83.6,
+      1.067,
+      3.863,
+      0.034
+     ],
+     [
+      83.7,
+      1.067,
+      3.863,
+      0.034
+     ],
+     [
+      83.8,
+      1.067,
+      3.863,
+      0.035
+     ],
+     [
+      83.9,
+      1.071,
+      3.864,
+      0.04
+     ],
+     [
+      84.0,
+      1.084,
+      3.867,
+      0.048
+     ],
+     [
+      84.1,
+      1.104,
+      3.872,
+      0.053
+     ],
+     [
+      84.2,
+      1.121,
+      3.875,
+      0.049
+     ],
+     [
+      84.3,
+      1.122,
+      3.876,
+      0.041
+     ],
+     [
+      84.4,
+      1.126,
+      3.877,
+      0.046
+     ],
+     [
+      84.5,
+      1.151,
+      3.883,
+      0.064
+     ],
+     [
+      84.6,
+      1.175,
+      3.889,
+      0.069
+     ],
+     [
+      84.7,
+      1.186,
+      3.892,
+      0.054
+     ],
+     [
+      84.8,
+      1.21,
+      3.898,
+      0.055
+     ],
+     [
+      84.9,
+      1.234,
+      3.904,
+      0.052
+     ],
+     [
+      85.0,
+      1.258,
+      3.91,
+      0.052
+     ],
+     [
+      85.1,
+      1.282,
+      3.916,
+      0.052
+     ],
+     [
+      85.2,
+      1.3,
+      3.919,
+      0.045
+     ],
+     [
+      85.3,
+      1.295,
+      4.021,
+      0.124
+     ],
+     [
+      85.4,
+      1.029,
+      4.045,
+      60.343
+     ],
+     [
+      85.5,
+      1.028,
+      4.056,
+      67.063
+     ],
+     [
+      85.6,
+      1.029,
+      4.07,
+      67.246
+     ],
+     [
+      85.7,
+      1.038,
+      4.106,
+      67.179
+     ],
+     [
+      85.8,
+      1.056,
+      4.142,
+      53.886
+     ],
+     [
+      85.9,
+      1.056,
+      4.143,
+      42.98
+     ],
+     [
+      86.0,
+      1.057,
+      4.144,
+      22.159
+     ],
+     [
+      86.1,
+      1.057,
+      4.144,
+      8.722
+     ],
+     [
+      86.2,
+      1.057,
+      4.145,
+      2.494
+     ],
+     [
+      86.3,
+      1.058,
+      4.146,
+      6.093
+     ],
+     [
+      86.4,
+      1.058,
+      4.146,
+      6.129
+     ],
+     [
+      86.5,
+      1.058,
+      4.147,
+      6.125
+     ],
+     [
+      86.6,
+      1.058,
+      4.147,
+      6.109
+     ],
+     [
+      86.7,
+      1.058,
+      4.147,
+      9.367
+     ],
+     [
+      86.8,
+      1.057,
+      4.147,
+      4.334
+     ],
+     [
+      86.9,
+      1.057,
+      4.147,
+      4.401
+     ],
+     [
+      87.0,
+      1.056,
+      4.147,
+      4.46
+     ],
+     [
+      87.1,
+      1.056,
+      4.147,
+      4.489
+     ],
+     [
+      87.2,
+      1.055,
+      4.148,
+      4.499
+     ],
+     [
+      87.3,
+      1.054,
+      4.147,
+      4.57
+     ],
+     [
+      87.4,
+      1.054,
+      4.147,
+      4.58
+     ]
+    ]
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.369056954332217,
+    -0.0493501240321939,
+    0.06116385036656158
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.167,
+   "min_gap_person_m": 0.7,
+   "min_gap_furniture_m": 1.504,
+   "min_gap_safety_m": 0.167,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.34,
+    -0.005
+   ],
+   "truth_path_m": 10.8,
+   "goal_error_m": 0.06,
+   "goal_yaw_err_deg": 4.5,
+   "amcl_err_max_m": 3.035,
+   "amcl_err_final_m": 0.024,
+   "elapsed_sim_s": 78.5,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 0.7,
+      "min_center_dist_m": 1.18
+     },
+     "student_rear": {
+      "min_gap_m": 3.317,
+      "min_center_dist_m": 3.783
+     },
+     "chair_m1": {
+      "min_gap_m": 1.747,
+      "min_center_dist_m": 2.313
+     },
+     "chair_m2": {
+      "min_gap_m": 1.504,
+      "min_center_dist_m": 1.978
+     }
+    },
+    "overall_min_gap_m": 0.7,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 23.2
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 7,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.094 yaw_err=-0.475 remaining=0.107",
+    "LATCH_ALIGNED dist=0.081 yaw_err=-0.061"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.059,
+    "final_dev_m": 0.029,
+    "final_row_m": 0.023,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.3801860605011775,
+    -0.01597494834820081,
+    -0.06890410003764369
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": -0.001,
+   "min_gap_person_m": -0.006,
+   "min_gap_furniture_m": 1.345,
+   "min_gap_safety_m": -0.006,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    3.554,
+    0.088
+   ],
+   "truth_path_m": 19.18,
+   "goal_error_m": 1.848,
+   "goal_yaw_err_deg": 0.4,
+   "amcl_err_max_m": 10.703,
+   "amcl_err_final_m": 1.766,
+   "elapsed_sim_s": 214.8,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": -0.006,
+      "min_center_dist_m": 0.444
+     },
+     "student_rear": {
+      "min_gap_m": 2.53,
+      "min_center_dist_m": 3.0
+     },
+     "chair_m1": {
+      "min_gap_m": 3.495,
+      "min_center_dist_m": 3.975
+     },
+     "chair_m2": {
+      "min_gap_m": 1.345,
+      "min_center_dist_m": 1.871
+     }
+    },
+    "overall_min_gap_m": -0.006,
+    "collision_events": 64,
+    "collision_models": [
+     "student_main"
+    ],
+    "stall_events": 2,
+    "stall_total_s": 97.4
+   },
+   "nav_success": true,
+   "truth_success": false,
+   "false_success": true,
+   "truth_reached_0.15m": false,
+   "run": 8,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=10.780"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 1.951,
+    "final_dev_m": 1.763,
+    "final_row_m": 1.766,
+    "over_0_5_s": 135.6,
+    "over_1_0_s": 127.5,
+    "drift_onset_s": 74.3,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      72.3,
+      -1.607,
+      3.989,
+      0.364
+     ],
+     [
+      72.4,
+      -1.617,
+      3.989,
+      0.373
+     ],
+     [
+      72.5,
+      -1.626,
+      3.989,
+      0.378
+     ],
+     [
+      72.6,
+      -1.635,
+      3.989,
+      0.384
+     ],
+     [
+      72.7,
+      -1.645,
+      3.989,
+      0.389
+     ],
+     [
+      72.8,
+      -1.655,
+      3.989,
+      0.395
+     ],
+     [
+      72.9,
+      -1.664,
+      3.989,
+      0.401
+     ],
+     [
+      73.0,
+      -1.673,
+      3.99,
+      0.408
+     ],
+     [
+      73.1,
+      -1.683,
+      3.99,
+      0.416
+     ],
+     [
+      73.2,
+      -1.697,
+      3.99,
+      0.43
+     ],
+     [
+      73.3,
+      -1.702,
+      3.99,
+      0.433
+     ],
+     [
+      73.4,
+      -1.716,
+      3.991,
+      0.446
+     ],
+     [
+      73.5,
+      -1.721,
+      3.991,
+      0.45
+     ],
+     [
+      73.6,
+      -1.736,
+      3.991,
+      0.46
+     ],
+     [
+      73.7,
+      -1.741,
+      3.992,
+      0.464
+     ],
+     [
+      73.8,
+      -1.751,
+      3.992,
+      0.472
+     ],
+     [
+      73.9,
+      -1.761,
+      3.992,
+      0.479
+     ],
+     [
+      74.0,
+      -1.77,
+      3.993,
+      0.487
+     ],
+     [
+      74.1,
+      -1.781,
+      3.994,
+      0.496
+     ],
+     [
+      74.2,
+      -1.783,
+      3.995,
+      0.5
+     ],
+     [
+      74.3,
+      -1.789,
+      3.997,
+      0.509
+     ],
+     [
+      74.4,
+      -1.79,
+      3.997,
+      0.51
+     ],
+     [
+      74.5,
+      -1.792,
+      3.998,
+      0.515
+     ],
+     [
+      74.6,
+      -1.795,
+      3.999,
+      0.52
+     ],
+     [
+      74.7,
+      -1.798,
+      4.0,
+      0.524
+     ],
+     [
+      74.8,
+      -1.8,
+      4.002,
+      0.527
+     ],
+     [
+      74.9,
+      -1.803,
+      4.003,
+      0.531
+     ],
+     [
+      75.0,
+      -1.806,
+      4.005,
+      0.534
+     ],
+     [
+      75.1,
+      -1.81,
+      4.006,
+      0.533
+     ],
+     [
+      75.2,
+      -1.817,
+      4.008,
+      0.533
+     ],
+     [
+      75.3,
+      -1.82,
+      4.009,
+      0.53
+     ],
+     [
+      75.4,
+      -1.827,
+      4.01,
+      0.532
+     ],
+     [
+      75.5,
+      -1.833,
+      4.011,
+      0.535
+     ],
+     [
+      75.6,
+      -1.845,
+      4.011,
+      0.54
+     ],
+     [
+      75.7,
+      -1.849,
+      4.01,
+      0.536
+     ],
+     [
+      75.8,
+      -1.857,
+      4.01,
+      0.54
+     ],
+     [
+      75.9,
+      -1.867,
+      4.009,
+      0.548
+     ],
+     [
+      76.0,
+      -1.875,
+      4.009,
+      0.557
+     ],
+     [
+      76.1,
+      -1.884,
+      4.008,
+      0.565
+     ],
+     [
+      76.2,
+      -1.893,
+      4.008,
+      0.574
+     ],
+     [
+      76.3,
+      -1.902,
+      4.007,
+      0.584
+     ]
+    ]
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.354278692779323,
+    -0.016340545488737326,
+    -0.08145083132397042
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.181,
+   "min_gap_person_m": 2.17,
+   "min_gap_furniture_m": 1.437,
+   "min_gap_safety_m": 0.181,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    5.34,
+    -0.039
+   ],
+   "truth_path_m": 10.77,
+   "goal_error_m": 0.071,
+   "goal_yaw_err_deg": 2.5,
+   "amcl_err_max_m": 10.686,
+   "amcl_err_final_m": 0.029,
+   "elapsed_sim_s": 71.6,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 2.755,
+      "min_center_dist_m": 3.25
+     },
+     "student_rear": {
+      "min_gap_m": 2.17,
+      "min_center_dist_m": 2.679
+     },
+     "chair_m1": {
+      "min_gap_m": 1.661,
+      "min_center_dist_m": 2.099
+     },
+     "chair_m2": {
+      "min_gap_m": 1.437,
+      "min_center_dist_m": 1.898
+     }
+    },
+    "overall_min_gap_m": 1.437,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 18.3
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 9,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.069,
+    "final_dev_m": 0.039,
+    "final_row_m": 0.029,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -5.440328362316654,
+    0.03474943663474599,
+    0.02074520627337821
+   ],
+   "goal": [
+    5.4,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.115,
+   "min_gap_person_m": -0.013,
+   "min_gap_furniture_m": 1.518,
+   "min_gap_safety_m": -0.013,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.347,
+    0.039
+   ],
+   "truth_path_m": 11.03,
+   "goal_error_m": 0.066,
+   "goal_yaw_err_deg": 4.6,
+   "amcl_err_max_m": 10.767,
+   "amcl_err_final_m": 0.056,
+   "elapsed_sim_s": 74.8,
+   "dynamic": {
+    "per_model": {
+     "student_main": {
+      "min_gap_m": 0.833,
+      "min_center_dist_m": 1.359
+     },
+     "student_rear": {
+      "min_gap_m": -0.013,
+      "min_center_dist_m": 0.458
+     },
+     "chair_m1": {
+      "min_gap_m": 1.621,
+      "min_center_dist_m": 2.051
+     },
+     "chair_m2": {
+      "min_gap_m": 1.518,
+      "min_center_dist_m": 1.949
+     }
+    },
+    "overall_min_gap_m": -0.013,
+    "collision_events": 91,
+    "collision_models": [
+     "student_rear"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 17.3
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 10,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.094 yaw_err=0.217 remaining=0.091",
+    "LATCH_ALIGNED dist=0.083 yaw_err=0.067"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.234,
+    "final_dev_m": 0.067,
+    "final_row_m": 0.056,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "aggregate": {
+  "runs": 5,
+  "success": 5,
+  "success_rate": 1.0,
+  "goal_error_m_mean": 0.039,
+  "goal_error_m_max": 0.048,
+  "goal_yaw_err_deg_max": 5.4,
+  "truth_path_m_mean": 14.45,
+  "elapsed_sim_s_mean": 60.0,
+  "amcl_err_final_m_mean": 0.018,
+  "min_static_gap_m_min": 0.205,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.5,
+  "recoveries": 0,
+  "collision_events_total": 301,
+  "collision_runs": 5,
+  "overall_min_gap_m_min": -0.325,
+  "stall_events_total": 0,
+  "stall_total_s_total": 14.9,
+  "truth_reached": 5
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.386057320154212,
+    1.8525010755222666,
+    -0.04499413632617615
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "min_static_gap_m": 0.219,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.317,
+    3.932
+   ],
+   "truth_path_m": 19.37,
+   "goal_error_m": 0.036,
+   "goal_yaw_err_deg": 4.4,
+   "amcl_err_max_m": 0.081,
+   "amcl_err_final_m": 0.014,
+   "elapsed_sim_s": 55.4,
+   "dynamic": {
+    "per_model": {
+     "person_a": {
+      "min_gap_m": 2.771,
+      "min_center_dist_m": 3.302
+     },
+     "person_b": {
+      "min_gap_m": 2.316,
+      "min_center_dist_m": 2.834
+     },
+     "person_c": {
+      "min_gap_m": 3.265,
+      "min_center_dist_m": 3.738
+     },
+     "person_d": {
+      "min_gap_m": 0.383,
+      "min_center_dist_m": 0.914
+     },
+     "table_shift": {
+      "min_gap_m": -0.325,
+      "min_center_dist_m": 0.522
+     },
+     "chair_x": {
+      "min_gap_m": 0.278,
+      "min_center_dist_m": 0.88
+     },
+     "chair_y": {
+      "min_gap_m": 2.96,
+      "min_center_dist_m": 3.563
+     }
+    },
+    "overall_min_gap_m": -0.325,
+    "collision_events": 65,
+    "collision_models": [
+     "table_shift"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 3.9
+   },
+   "run": 1
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.427678926185118,
+    1.9236471214164013,
+    0.03533989748458227
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "min_static_gap_m": 0.221,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.314,
+    3.924
+   ],
+   "truth_path_m": 12.81,
+   "goal_error_m": 0.028,
+   "goal_yaw_err_deg": 5.4,
+   "amcl_err_max_m": 11.906,
+   "amcl_err_final_m": 0.012,
+   "elapsed_sim_s": 55.8,
+   "dynamic": {
+    "per_model": {
+     "person_a": {
+      "min_gap_m": 0.044,
+      "min_center_dist_m": 0.537
+     },
+     "person_b": {
+      "min_gap_m": 0.324,
+      "min_center_dist_m": 0.807
+     },
+     "person_c": {
+      "min_gap_m": 4.708,
+      "min_center_dist_m": 5.148
+     },
+     "person_d": {
+      "min_gap_m": 0.605,
+      "min_center_dist_m": 1.048
+     },
+     "table_shift": {
+      "min_gap_m": -0.305,
+      "min_center_dist_m": 0.549
+     },
+     "chair_x": {
+      "min_gap_m": 0.473,
+      "min_center_dist_m": 1.079
+     },
+     "chair_y": {
+      "min_gap_m": 3.767,
+      "min_center_dist_m": 4.257
+     }
+    },
+    "overall_min_gap_m": -0.305,
+    "collision_events": 65,
+    "collision_models": [
+     "table_shift"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 1.2
+   },
+   "run": 2
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.3607820432295155,
+    1.8586938832629416,
+    -0.015615636062945915
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "min_static_gap_m": 0.205,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    5.325,
+    3.935
+   ],
+   "truth_path_m": 12.78,
+   "goal_error_m": 0.043,
+   "goal_yaw_err_deg": 4.3,
+   "amcl_err_max_m": 11.847,
+   "amcl_err_final_m": 0.02,
+   "elapsed_sim_s": 55.6,
+   "dynamic": {
+    "per_model": {
+     "person_a": {
+      "min_gap_m": 0.655,
+      "min_center_dist_m": 1.183
+     },
+     "person_b": {
+      "min_gap_m": 0.804,
+      "min_center_dist_m": 1.326
+     },
+     "person_c": {
+      "min_gap_m": 0.479,
+      "min_center_dist_m": 0.951
+     },
+     "person_d": {
+      "min_gap_m": 1.29,
+      "min_center_dist_m": 1.812
+     },
+     "table_shift": {
+      "min_gap_m": -0.31,
+      "min_center_dist_m": 0.525
+     },
+     "chair_x": {
+      "min_gap_m": 0.301,
+      "min_center_dist_m": 0.9
+     },
+     "chair_y": {
+      "min_gap_m": 3.783,
+      "min_center_dist_m": 4.274
+     }
+    },
+    "overall_min_gap_m": -0.31,
+    "collision_events": 65,
+    "collision_models": [
+     "table_shift"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 0.8
+   },
+   "run": 3
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.447020278056193,
+    1.8718637974803602,
+    0.001071057620672472
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "min_static_gap_m": 0.221,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    5.319,
+    3.945
+   ],
+   "truth_path_m": 13.29,
+   "goal_error_m": 0.048,
+   "goal_yaw_err_deg": 4.7,
+   "amcl_err_max_m": 11.932,
+   "amcl_err_final_m": 0.026,
+   "elapsed_sim_s": 61.3,
+   "dynamic": {
+    "per_model": {
+     "person_a": {
+      "min_gap_m": 0.829,
+      "min_center_dist_m": 1.302
+     },
+     "person_b": {
+      "min_gap_m": 0.358,
+      "min_center_dist_m": 0.847
+     },
+     "person_c": {
+      "min_gap_m": 2.049,
+      "min_center_dist_m": 2.522
+     },
+     "person_d": {
+      "min_gap_m": 0.225,
+      "min_center_dist_m": 0.673
+     },
+     "table_shift": {
+      "min_gap_m": -0.297,
+      "min_center_dist_m": 0.555
+     },
+     "chair_x": {
+      "min_gap_m": 0.403,
+      "min_center_dist_m": 0.854
+     },
+     "chair_y": {
+      "min_gap_m": 3.749,
+      "min_center_dist_m": 4.224
+     }
+    },
+    "overall_min_gap_m": -0.297,
+    "collision_events": 57,
+    "collision_models": [
+     "table_shift"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 3.4
+   },
+   "run": 4
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.447346403031614,
+    1.8698837650686648,
+    0.029976887555904635
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "min_static_gap_m": 0.21,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    5.313,
+    3.938
+   ],
+   "truth_path_m": 13.98,
+   "goal_error_m": 0.04,
+   "goal_yaw_err_deg": 4.6,
+   "amcl_err_max_m": 11.924,
+   "amcl_err_final_m": 0.018,
+   "elapsed_sim_s": 71.7,
+   "dynamic": {
+    "per_model": {
+     "person_a": {
+      "min_gap_m": 0.005,
+      "min_center_dist_m": 0.491
+     },
+     "person_b": {
+      "min_gap_m": 0.299,
+      "min_center_dist_m": 0.823
+     },
+     "person_c": {
+      "min_gap_m": 0.542,
+      "min_center_dist_m": 1.061
+     },
+     "person_d": {
+      "min_gap_m": 3.902,
+      "min_center_dist_m": 4.42
+     },
+     "table_shift": {
+      "min_gap_m": -0.315,
+      "min_center_dist_m": 0.531
+     },
+     "chair_x": {
+      "min_gap_m": 0.954,
+      "min_center_dist_m": 1.561
+     },
+     "chair_y": {
+      "min_gap_m": 3.138,
+      "min_center_dist_m": 3.688
+     }
+    },
+    "overall_min_gap_m": -0.315,
+    "collision_events": 49,
+    "collision_models": [
+     "table_shift"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 5.6
+   },
+   "run": 5
+  }
+ ]
+}

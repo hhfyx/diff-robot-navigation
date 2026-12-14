@@ -1,0 +1,1281 @@
+{
+ "aggregate": {
+  "runs": 10,
+  "success": 10,
+  "success_rate": 1.0,
+  "truth_success": 10,
+  "nav_success": 10,
+  "false_success": 0,
+  "goal_error_m_mean": 0.075,
+  "goal_error_m_max": 0.128,
+  "goal_yaw_err_deg_max": 5.2,
+  "truth_path_m_mean": 16.4,
+  "elapsed_sim_s_mean": 114.8,
+  "amcl_err_final_m_mean": 0.033,
+  "min_static_gap_m_min": 0.039,
+  "min_gap_person_m_min": -0.014,
+  "min_gap_furniture_m_min": 1.148,
+  "min_gap_safety_m_min": -0.014,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.5,
+  "latch_triggers_total": 5,
+  "backup_triggers_total": 0,
+  "recoveries": 0,
+  "collision_events_total": 355,
+  "collision_runs": 6,
+  "overall_min_gap_m_min": -0.014,
+  "stall_events_total": 0,
+  "stall_total_s_total": 337.1,
+  "truth_reached": 10
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.386057320154212,
+    -0.04749892447773331,
+    -0.04499413632617615
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.039,
+   "min_gap_person_m": 0.144,
+   "min_gap_furniture_m": 1.203,
+   "min_gap_safety_m": 0.039,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.169,
+    0.05
+   ],
+   "truth_path_m": 24.56,
+   "goal_error_m": 0.058,
+   "goal_yaw_err_deg": 0.4,
+   "amcl_err_max_m": 0.123,
+   "amcl_err_final_m": 0.049,
+   "elapsed_sim_s": 131.9,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 0.144,
+      "min_center_dist_m": 0.621
+     },
+     "guest_lobby": {
+      "min_gap_m": 1.383,
+      "min_center_dist_m": 1.831
+     },
+     "cart_shift": {
+      "min_gap_m": 1.203,
+      "min_center_dist_m": 1.727
+     }
+    },
+    "overall_min_gap_m": 0.144,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 46.9
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 1,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.099,
+    "final_dev_m": 0.062,
+    "final_row_m": 0.049,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.427678926185118,
+    0.02364712141640124,
+    0.03533989748458227
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.166,
+   "min_gap_person_m": -0.008,
+   "min_gap_furniture_m": 1.312,
+   "min_gap_safety_m": -0.008,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.078,
+    -0.04
+   ],
+   "truth_path_m": 19.27,
+   "goal_error_m": 0.128,
+   "goal_yaw_err_deg": 4.0,
+   "amcl_err_max_m": 14.561,
+   "amcl_err_final_m": 0.041,
+   "elapsed_sim_s": 149.7,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": -0.008,
+      "min_center_dist_m": 0.444
+     },
+     "guest_lobby": {
+      "min_gap_m": 0.379,
+      "min_center_dist_m": 0.897
+     },
+     "cart_shift": {
+      "min_gap_m": 1.312,
+      "min_center_dist_m": 1.913
+     }
+    },
+    "overall_min_gap_m": -0.008,
+    "collision_events": 87,
+    "collision_models": [
+     "guest_main"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 41.4
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 2,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.094 yaw_err=0.186 remaining=0.072",
+    "LATCH_ALIGNED dist=0.094 yaw_err=0.066"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 1.711,
+    "final_dev_m": 0.112,
+    "final_row_m": 0.041,
+    "over_0_5_s": 95.1,
+    "over_1_0_s": 43.3,
+    "drift_onset_s": 40.9,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      38.9,
+      -3.303,
+      1.509,
+      0.34
+     ],
+     [
+      39.0,
+      -3.309,
+      1.507,
+      0.348
+     ],
+     [
+      39.1,
+      -3.313,
+      1.508,
+      0.357
+     ],
+     [
+      39.2,
+      -3.318,
+      1.508,
+      0.364
+     ],
+     [
+      39.3,
+      -3.322,
+      1.508,
+      0.367
+     ],
+     [
+      39.4,
+      -3.334,
+      1.512,
+      0.38
+     ],
+     [
+      39.5,
+      -3.342,
+      1.516,
+      0.384
+     ],
+     [
+      39.6,
+      -3.347,
+      1.518,
+      0.383
+     ],
+     [
+      39.7,
+      -3.361,
+      1.524,
+      0.394
+     ],
+     [
+      39.8,
+      -3.366,
+      1.527,
+      0.4
+     ],
+     [
+      39.9,
+      -3.382,
+      1.534,
+      0.41
+     ],
+     [
+      40.0,
+      -3.387,
+      1.536,
+      0.416
+     ],
+     [
+      40.1,
+      -3.397,
+      1.541,
+      0.427
+     ],
+     [
+      40.2,
+      -3.412,
+      1.548,
+      0.444
+     ],
+     [
+      40.3,
+      -3.417,
+      1.55,
+      0.449
+     ],
+     [
+      40.4,
+      -3.428,
+      1.555,
+      0.46
+     ],
+     [
+      40.5,
+      -3.438,
+      1.56,
+      0.468
+     ],
+     [
+      40.6,
+      -3.447,
+      1.565,
+      0.479
+     ],
+     [
+      40.7,
+      -3.457,
+      1.569,
+      0.486
+     ],
+     [
+      40.8,
+      -3.467,
+      1.575,
+      0.497
+     ],
+     [
+      40.9,
+      -3.477,
+      1.58,
+      0.504
+     ],
+     [
+      41.0,
+      -3.486,
+      1.585,
+      0.515
+     ],
+     [
+      41.1,
+      -3.501,
+      1.592,
+      0.527
+     ],
+     [
+      41.2,
+      -3.506,
+      1.594,
+      0.532
+     ],
+     [
+      41.3,
+      -3.52,
+      1.601,
+      0.548
+     ],
+     [
+      41.4,
+      -3.525,
+      1.603,
+      0.553
+     ],
+     [
+      41.5,
+      -3.54,
+      1.61,
+      0.567
+     ],
+     [
+      41.6,
+      -3.545,
+      1.613,
+      0.573
+     ],
+     [
+      41.7,
+      -3.56,
+      1.619,
+      0.586
+     ],
+     [
+      41.8,
+      -3.569,
+      1.625,
+      0.591
+     ],
+     [
+      41.9,
+      -3.58,
+      1.63,
+      0.603
+     ],
+     [
+      42.0,
+      -3.585,
+      1.633,
+      0.607
+     ],
+     [
+      42.1,
+      -3.6,
+      1.64,
+      0.622
+     ],
+     [
+      42.2,
+      -3.612,
+      1.645,
+      0.63
+     ],
+     [
+      42.3,
+      -3.616,
+      1.648,
+      0.633
+     ],
+     [
+      42.4,
+      -3.63,
+      1.656,
+      0.649
+     ],
+     [
+      42.5,
+      -3.639,
+      1.662,
+      0.656
+     ],
+     [
+      42.6,
+      -3.65,
+      1.667,
+      0.666
+     ],
+     [
+      42.7,
+      -3.654,
+      1.67,
+      0.669
+     ],
+     [
+      42.8,
+      -3.665,
+      1.674,
+      0.677
+     ],
+     [
+      42.9,
+      -3.678,
+      1.679,
+      0.691
+     ]
+    ]
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.3607820432295155,
+    -0.04130611673705839,
+    -0.015615636062945915
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.072,
+   "min_gap_person_m": -0.014,
+   "min_gap_furniture_m": 1.175,
+   "min_gap_safety_m": -0.014,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.118,
+    -0.022
+   ],
+   "truth_path_m": 15.55,
+   "goal_error_m": 0.085,
+   "goal_yaw_err_deg": 0.7,
+   "amcl_err_max_m": 14.54,
+   "amcl_err_final_m": 0.023,
+   "elapsed_sim_s": 103.8,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": -0.014,
+      "min_center_dist_m": 0.444
+     },
+     "guest_lobby": {
+      "min_gap_m": 1.349,
+      "min_center_dist_m": 1.861
+     },
+     "cart_shift": {
+      "min_gap_m": 1.175,
+      "min_center_dist_m": 1.776
+     }
+    },
+    "overall_min_gap_m": -0.014,
+    "collision_events": 66,
+    "collision_models": [
+     "guest_main"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 23.0
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 3,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=14.565"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.371,
+    "final_dev_m": 0.038,
+    "final_row_m": 0.023,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.447020278056193,
+    -0.028136202519639664,
+    0.001071057620672472
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.134,
+   "min_gap_person_m": -0.013,
+   "min_gap_furniture_m": 1.302,
+   "min_gap_safety_m": -0.013,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.169,
+    0.052
+   ],
+   "truth_path_m": 14.93,
+   "goal_error_m": 0.061,
+   "goal_yaw_err_deg": 0.9,
+   "amcl_err_max_m": 14.555,
+   "amcl_err_final_m": 0.046,
+   "elapsed_sim_s": 106.2,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": -0.013,
+      "min_center_dist_m": 0.46
+     },
+     "guest_lobby": {
+      "min_gap_m": -0.007,
+      "min_center_dist_m": 0.503
+     },
+     "cart_shift": {
+      "min_gap_m": 1.302,
+      "min_center_dist_m": 1.772
+     }
+    },
+    "overall_min_gap_m": -0.013,
+    "collision_events": 49,
+    "collision_models": [
+     "guest_lobby",
+     "guest_main"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 29.1
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 4,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.124,
+    "final_dev_m": 0.047,
+    "final_row_m": 0.046,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.447346403031614,
+    -0.030116234931335154,
+    0.029976887555904635
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.218,
+   "min_gap_person_m": 0.293,
+   "min_gap_furniture_m": 1.195,
+   "min_gap_safety_m": 0.218,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.146,
+    -0.059
+   ],
+   "truth_path_m": 14.69,
+   "goal_error_m": 0.08,
+   "goal_yaw_err_deg": 1.0,
+   "amcl_err_max_m": 14.592,
+   "amcl_err_final_m": 0.046,
+   "elapsed_sim_s": 109.8,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 1.003,
+      "min_center_dist_m": 1.525
+     },
+     "guest_lobby": {
+      "min_gap_m": 0.293,
+      "min_center_dist_m": 0.815
+     },
+     "cart_shift": {
+      "min_gap_m": 1.195,
+      "min_center_dist_m": 1.733
+     }
+    },
+    "overall_min_gap_m": 0.293,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 37.4
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 5,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.103,
+    "final_dev_m": 0.042,
+    "final_row_m": 0.046,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.395505851939679,
+    -0.027955937795930332,
+    0.017853136775181744
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.178,
+   "min_gap_person_m": 0.163,
+   "min_gap_furniture_m": 1.334,
+   "min_gap_safety_m": 0.163,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.116,
+    0.02
+   ],
+   "truth_path_m": 14.89,
+   "goal_error_m": 0.086,
+   "goal_yaw_err_deg": 1.6,
+   "amcl_err_max_m": 14.513,
+   "amcl_err_final_m": 0.016,
+   "elapsed_sim_s": 117.9,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 0.163,
+      "min_center_dist_m": 0.655
+     },
+     "guest_lobby": {
+      "min_gap_m": 1.931,
+      "min_center_dist_m": 2.443
+     },
+     "cart_shift": {
+      "min_gap_m": 1.334,
+      "min_center_dist_m": 1.948
+     }
+    },
+    "overall_min_gap_m": 0.163,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 42.3
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 6,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [],
+   "amcl_drift": {
+    "max_dev_m": 0.097,
+    "final_dev_m": 0.047,
+    "final_row_m": 0.017,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.369056954332217,
+    -0.0493501240321939,
+    0.06116385036656158
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.167,
+   "min_gap_person_m": -0.013,
+   "min_gap_furniture_m": 1.148,
+   "min_gap_safety_m": -0.013,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.128,
+    -0.026
+   ],
+   "truth_path_m": 15.89,
+   "goal_error_m": 0.077,
+   "goal_yaw_err_deg": 3.5,
+   "amcl_err_max_m": 14.481,
+   "amcl_err_final_m": 0.023,
+   "elapsed_sim_s": 128.1,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": -0.013,
+      "min_center_dist_m": 0.454
+     },
+     "guest_lobby": {
+      "min_gap_m": -0.001,
+      "min_center_dist_m": 0.445
+     },
+     "cart_shift": {
+      "min_gap_m": 1.148,
+      "min_center_dist_m": 1.625
+     }
+    },
+    "overall_min_gap_m": -0.013,
+    "collision_events": 107,
+    "collision_models": [
+     "guest_lobby",
+     "guest_main"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 38.9
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 7,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.098 yaw_err=-0.290 remaining=0.118",
+    "LATCH_ALIGNED dist=0.091 yaw_err=-0.075"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.594,
+    "final_dev_m": 0.031,
+    "final_row_m": 0.023,
+    "over_0_5_s": 4.7,
+    "over_1_0_s": 0,
+    "drift_onset_s": 43.3,
+    "drift_phase": "中途丢失",
+    "drift_samples": [
+     [
+      41.3,
+      -4.853,
+      -0.28,
+      0.327
+     ],
+     [
+      41.4,
+      -4.853,
+      -0.285,
+      0.332
+     ],
+     [
+      41.5,
+      -4.855,
+      -0.298,
+      0.346
+     ],
+     [
+      41.6,
+      -4.856,
+      -0.308,
+      0.355
+     ],
+     [
+      41.7,
+      -4.856,
+      -0.317,
+      0.364
+     ],
+     [
+      41.8,
+      -4.858,
+      -0.326,
+      0.374
+     ],
+     [
+      41.9,
+      -4.858,
+      -0.331,
+      0.379
+     ],
+     [
+      42.0,
+      -4.859,
+      -0.345,
+      0.393
+     ],
+     [
+      42.1,
+      -4.86,
+      -0.35,
+      0.397
+     ],
+     [
+      42.2,
+      -4.861,
+      -0.359,
+      0.406
+     ],
+     [
+      42.3,
+      -4.862,
+      -0.368,
+      0.416
+     ],
+     [
+      42.4,
+      -4.863,
+      -0.377,
+      0.425
+     ],
+     [
+      42.5,
+      -4.864,
+      -0.386,
+      0.434
+     ],
+     [
+      42.6,
+      -4.865,
+      -0.395,
+      0.443
+     ],
+     [
+      42.7,
+      -4.866,
+      -0.404,
+      0.452
+     ],
+     [
+      42.8,
+      -4.867,
+      -0.413,
+      0.461
+     ],
+     [
+      42.9,
+      -4.868,
+      -0.422,
+      0.47
+     ],
+     [
+      43.0,
+      -4.869,
+      -0.431,
+      0.479
+     ],
+     [
+      43.1,
+      -4.87,
+      -0.44,
+      0.488
+     ],
+     [
+      43.2,
+      -4.871,
+      -0.449,
+      0.497
+     ],
+     [
+      43.3,
+      -4.872,
+      -0.458,
+      0.506
+     ],
+     [
+      43.4,
+      -4.873,
+      -0.467,
+      0.515
+     ],
+     [
+      43.5,
+      -4.874,
+      -0.476,
+      0.524
+     ],
+     [
+      43.6,
+      -4.875,
+      -0.485,
+      0.532
+     ],
+     [
+      43.7,
+      -4.875,
+      -0.494,
+      0.541
+     ],
+     [
+      43.8,
+      -4.875,
+      -0.496,
+      0.545
+     ],
+     [
+      43.9,
+      -4.874,
+      -0.496,
+      0.553
+     ],
+     [
+      44.0,
+      -4.872,
+      -0.492,
+      0.57
+     ],
+     [
+      44.1,
+      -4.87,
+      -0.488,
+      0.565
+     ],
+     [
+      44.2,
+      -4.868,
+      -0.485,
+      0.572
+     ],
+     [
+      44.3,
+      -4.866,
+      -0.479,
+      0.577
+     ],
+     [
+      44.4,
+      -4.862,
+      -0.47,
+      0.578
+     ],
+     [
+      44.5,
+      -4.861,
+      -0.467,
+      0.583
+     ],
+     [
+      44.6,
+      -4.859,
+      -0.462,
+      0.587
+     ],
+     [
+      44.7,
+      -4.859,
+      -0.462,
+      0.594
+     ],
+     [
+      44.8,
+      -4.859,
+      -0.463,
+      0.593
+     ],
+     [
+      44.9,
+      -4.859,
+      -0.463,
+      0.593
+     ],
+     [
+      45.0,
+      -4.859,
+      -0.463,
+      0.591
+     ],
+     [
+      45.1,
+      -4.859,
+      -0.463,
+      0.589
+     ],
+     [
+      45.2,
+      -4.859,
+      -0.463,
+      0.587
+     ],
+     [
+      45.3,
+      -4.859,
+      -0.463,
+      0.586
+     ]
+    ]
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.3801860605011775,
+    -0.01597494834820081,
+    -0.06890410003764369
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.191,
+   "min_gap_person_m": -0.013,
+   "min_gap_furniture_m": 1.242,
+   "min_gap_safety_m": -0.013,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.144,
+    0.0
+   ],
+   "truth_path_m": 14.86,
+   "goal_error_m": 0.056,
+   "goal_yaw_err_deg": 4.2,
+   "amcl_err_max_m": 14.489,
+   "amcl_err_final_m": 0.031,
+   "elapsed_sim_s": 118.3,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 1.158,
+      "min_center_dist_m": 1.686
+     },
+     "guest_lobby": {
+      "min_gap_m": -0.013,
+      "min_center_dist_m": 0.454
+     },
+     "cart_shift": {
+      "min_gap_m": 1.242,
+      "min_center_dist_m": 1.749
+     }
+    },
+    "overall_min_gap_m": -0.013,
+    "collision_events": 41,
+    "collision_models": [
+     "guest_lobby"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 38.4
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 8,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=14.580",
+    "LATCH_START dist=0.096 yaw_err=0.492 remaining=0.072",
+    "LATCH_ALIGNED dist=0.088 yaw_err=0.074"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.195,
+    "final_dev_m": 0.046,
+    "final_row_m": 0.031,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.354278692779323,
+    -0.016340545488737326,
+    -0.08145083132397042
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.142,
+   "min_gap_person_m": 0.463,
+   "min_gap_furniture_m": 1.235,
+   "min_gap_safety_m": 0.142,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    7.153,
+    0.021
+   ],
+   "truth_path_m": 14.6,
+   "goal_error_m": 0.051,
+   "goal_yaw_err_deg": 4.0,
+   "amcl_err_max_m": 14.469,
+   "amcl_err_final_m": 0.034,
+   "elapsed_sim_s": 82.4,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 1.631,
+      "min_center_dist_m": 2.133
+     },
+     "guest_lobby": {
+      "min_gap_m": 0.463,
+      "min_center_dist_m": 0.95
+     },
+     "cart_shift": {
+      "min_gap_m": 1.235,
+      "min_center_dist_m": 1.745
+     }
+    },
+    "overall_min_gap_m": 0.463,
+    "collision_events": 0,
+    "collision_models": [],
+    "stall_events": 0,
+    "stall_total_s": 13.5
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 9,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=14.554",
+    "LATCH_START dist=0.097 yaw_err=0.301 remaining=0.118",
+    "LATCH_ALIGNED dist=0.088 yaw_err=0.059"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.105,
+    "final_dev_m": 0.048,
+    "final_row_m": 0.034,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -7.440328362316654,
+    0.03474943663474599,
+    0.02074520627337821
+   ],
+   "goal": [
+    7.2,
+    0.0,
+    0.0
+   ],
+   "min_static_gap_m": 0.189,
+   "min_gap_person_m": -0.005,
+   "min_gap_furniture_m": 1.167,
+   "min_gap_safety_m": -0.005,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    7.133,
+    0.002
+   ],
+   "truth_path_m": 14.76,
+   "goal_error_m": 0.067,
+   "goal_yaw_err_deg": 5.2,
+   "amcl_err_max_m": 14.566,
+   "amcl_err_final_m": 0.024,
+   "elapsed_sim_s": 100.3,
+   "dynamic": {
+    "per_model": {
+     "guest_main": {
+      "min_gap_m": 1.362,
+      "min_center_dist_m": 1.877
+     },
+     "guest_lobby": {
+      "min_gap_m": -0.005,
+      "min_center_dist_m": 0.497
+     },
+     "cart_shift": {
+      "min_gap_m": 1.167,
+      "min_center_dist_m": 1.643
+     }
+    },
+    "overall_min_gap_m": -0.005,
+    "collision_events": 5,
+    "collision_models": [
+     "guest_lobby"
+    ],
+    "stall_events": 0,
+    "stall_total_s": 26.2
+   },
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 10,
+   "seed": 42,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=14.640",
+    "LATCH_START dist=0.100 yaw_err=-0.520 remaining=0.118",
+    "LATCH_ALIGNED dist=0.083 yaw_err=-0.076"
+   ],
+   "amcl_drift": {
+    "max_dev_m": 0.115,
+    "final_dev_m": 0.036,
+    "final_row_m": 0.024,
+    "over_0_5_s": 0,
+    "over_1_0_s": 0,
+    "drift_onset_s": null,
+    "drift_phase": "无",
+    "drift_samples": []
+   }
+  }
+ ]
+}

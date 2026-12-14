@@ -1,0 +1,211 @@
+{
+ "aggregate": {
+  "runs": 5,
+  "success": 5,
+  "success_rate": 1.0,
+  "goal_error_m_mean": 0.074,
+  "goal_error_m_max": 0.104,
+  "goal_yaw_err_deg_max": 5.8,
+  "truth_path_m_mean": 19.38,
+  "elapsed_sim_s_mean": 155.1,
+  "amcl_err_final_m_mean": 0.07,
+  "min_static_gap_m_min": 0.083,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.5,
+  "recoveries": 0,
+  "truth_reached": 5
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.796144816066262,
+    -2.9803775677362947,
+    1.4995866442790722
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.109,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    6.284,
+    1.115
+   ],
+   "truth_path_m": 24.26,
+   "goal_error_m": 0.086,
+   "goal_yaw_err_deg": 4.5,
+   "amcl_err_max_m": 0.102,
+   "amcl_err_final_m": 0.067,
+   "elapsed_sim_s": 149.9,
+   "run": 1,
+   "seed": 43,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_START dist=0.090 yaw_err=0.971 remaining=0.092",
+    "LATCH_ALIGNED dist=0.096 yaw_err=0.074"
+   ]
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.759146412074551,
+    -2.99580279908954,
+    1.6432073232958546
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.176,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    6.331,
+    1.203
+   ],
+   "truth_path_m": 19.67,
+   "goal_error_m": 0.031,
+   "goal_yaw_err_deg": 2.8,
+   "amcl_err_max_m": 13.633,
+   "amcl_err_final_m": 0.109,
+   "elapsed_sim_s": 177.7,
+   "run": 2,
+   "seed": 44,
+   "latch_triggers": 2,
+   "backup_triggers": 2,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=13.717",
+    "LATCH_START dist=0.096 yaw_err=2.541 remaining=0.124",
+    "LATCH_BACKUP dist=0.105",
+    "LATCH_BACKUP_ABORT dist=0.138 start=0.105",
+    "LATCH_START dist=0.096 yaw_err=-0.296 remaining=0.124",
+    "LATCH_ALIGNED dist=0.068 yaw_err=-0.062"
+   ]
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.7728124585615905,
+    -3.001197179214909,
+    1.4871758684742333
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.122,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.474,
+   "truth_final": [
+    6.253,
+    1.162
+   ],
+   "truth_path_m": 16.72,
+   "goal_error_m": 0.06,
+   "goal_yaw_err_deg": 5.8,
+   "amcl_err_max_m": 13.709,
+   "amcl_err_final_m": 0.053,
+   "elapsed_sim_s": 136.5,
+   "run": 3,
+   "seed": 45,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=13.732",
+    "LATCH_START dist=0.095 yaw_err=0.750 remaining=0.092"
+   ]
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.711173192354751,
+    -3.0100005604028985,
+    1.5885240365548463
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.139,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.5,
+   "truth_final": [
+    6.358,
+    1.286
+   ],
+   "truth_path_m": 19.37,
+   "goal_error_m": 0.104,
+   "goal_yaw_err_deg": 4.9,
+   "amcl_err_max_m": 13.577,
+   "amcl_err_final_m": 0.053,
+   "elapsed_sim_s": 179.4,
+   "run": 4,
+   "seed": 46,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=13.675",
+    "LATCH_START dist=0.094 yaw_err=2.351 remaining=0.124",
+    "LATCH_ALIGNED dist=0.090 yaw_err=0.077"
+   ]
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "start": [
+    -6.7648153744172115,
+    -3.00698137540099,
+    1.5615341727179148
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.083,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    6.295,
+    1.11
+   ],
+   "truth_path_m": 16.86,
+   "goal_error_m": 0.09,
+   "goal_yaw_err_deg": 5.1,
+   "amcl_err_max_m": 13.761,
+   "amcl_err_final_m": 0.068,
+   "elapsed_sim_s": 131.8,
+   "run": 5,
+   "seed": 47,
+   "latch_triggers": 1,
+   "backup_triggers": 0,
+   "latch_reenter": 0,
+   "latch_timeout": 0,
+   "latch_events": [
+    "LATCH_RESET_FAR dist=13.726",
+    "LATCH_START dist=0.092 yaw_err=1.108 remaining=0.092",
+    "LATCH_ALIGNED dist=0.086 yaw_err=0.073"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "aggregate": {
+  "runs": 3,
+  "success": 0,
+  "success_rate": 0.0,
+  "goal_error_m_mean": null,
+  "goal_error_m_max": null,
+  "goal_yaw_err_deg_max": null,
+  "truth_path_m_mean": null,
+  "elapsed_sim_s_mean": null,
+  "amcl_err_final_m_mean": null,
+  "min_static_gap_m_min": 0.041,
+  "max_speed_m_s_max": 0.25,
+  "max_accel_m_s2_max": 1.0,
+  "recoveries": 0,
+  "truth_reached": 0
+ },
+ "runs": [
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.736057320154211,
+    -3.0474989244777335,
+    1.5258058636738239
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.142,
+   "max_speed_m_s": 0.118,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    -6.817,
+    -1.125
+   ],
+   "truth_path_m": 10.52,
+   "goal_error_m": 13.321,
+   "goal_yaw_err_deg": 83.8,
+   "amcl_err_max_m": 0.077,
+   "amcl_err_final_m": 0.067,
+   "elapsed_sim_s": 243.0,
+   "run": 1
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.777678926185118,
+    -2.9763528785835986,
+    1.6061398974845822
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.12,
+   "max_speed_m_s": 0.118,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    -6.749,
+    -2.779
+   ],
+   "truth_path_m": 1.58,
+   "goal_error_m": 13.642,
+   "goal_yaw_err_deg": 73.6,
+   "amcl_err_max_m": 1.831,
+   "amcl_err_final_m": 0.065,
+   "elapsed_sim_s": 240.0,
+   "run": 2
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "start": [
+    -6.710782043229515,
+    -3.0413061167370583,
+    1.555184363937054
+   ],
+   "goal": [
+    6.3,
+    1.2,
+    1.5708
+   ],
+   "min_static_gap_m": 0.041,
+   "max_speed_m_s": 0.25,
+   "max_accel_m_s2": 1.0,
+   "truth_final": [
+    -6.613,
+    -4.134
+   ],
+   "truth_path_m": 5.08,
+   "goal_error_m": 13.971,
+   "goal_yaw_err_deg": 2.4,
+   "amcl_err_max_m": 0.298,
+   "amcl_err_final_m": 0.066,
+   "elapsed_sim_s": 243.0,
+   "run": 3
+  }
+ ]
+}
