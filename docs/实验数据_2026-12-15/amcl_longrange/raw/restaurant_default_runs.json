@@ -1,0 +1,358 @@
+{
+ "aggregate": {
+  "config": "default",
+  "runs": 10,
+  "truth_success": 8,
+  "success_rate": 0.8,
+  "nav_success": 9,
+  "false_success": 1,
+  "elapsed_sim_s_mean": 115.6,
+  "goal_error_m_mean": 0.381,
+  "goal_error_m_max": 2.272,
+  "goal_yaw_err_deg_mean": 10.2,
+  "amcl_err_max_m_max": 2.1
+ },
+ "runs": [
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.386057320154212,
+    1.8525010755222666,
+    -0.04499413632617615
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.245,
+    3.937
+   ],
+   "truth_path_m": 13.06,
+   "goal_error_m": 0.067,
+   "goal_yaw_err_deg": 4.9,
+   "amcl_samples": 987,
+   "amcl_err_max_m": 0.086,
+   "amcl_err_final_m": 0.039,
+   "elapsed_sim_s": 98.7,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 1,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.427678926185118,
+    1.9236471214164013,
+    0.03533989748458227
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.272,
+    3.978
+   ],
+   "truth_path_m": 13.51,
+   "goal_error_m": 0.083,
+   "goal_yaw_err_deg": 5.6,
+   "amcl_samples": 1189,
+   "amcl_err_max_m": 0.208,
+   "amcl_err_final_m": 0.027,
+   "elapsed_sim_s": 118.9,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 2,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.3607820432295155,
+    1.8586938832629416,
+    -0.015615636062945915
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.265,
+    3.955
+   ],
+   "truth_path_m": 13.11,
+   "goal_error_m": 0.065,
+   "goal_yaw_err_deg": 6.3,
+   "amcl_samples": 1029,
+   "amcl_err_max_m": 0.093,
+   "amcl_err_final_m": 0.025,
+   "elapsed_sim_s": 102.8,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 3,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.447020278056193,
+    1.8718637974803602,
+    0.001071057620672472
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.329,
+    3.894
+   ],
+   "truth_path_m": 13.32,
+   "goal_error_m": 0.03,
+   "goal_yaw_err_deg": 0.6,
+   "amcl_samples": 1134,
+   "amcl_err_max_m": 0.168,
+   "amcl_err_final_m": 0.062,
+   "elapsed_sim_s": 113.4,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 4,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.447346403031614,
+    1.8698837650686648,
+    0.029976887555904635
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.197,
+    3.903
+   ],
+   "truth_path_m": 13.18,
+   "goal_error_m": 0.103,
+   "goal_yaw_err_deg": 5.0,
+   "amcl_samples": 919,
+   "amcl_err_max_m": 0.384,
+   "amcl_err_final_m": 0.055,
+   "elapsed_sim_s": 91.9,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 5,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.395505851939679,
+    1.8720440622040695,
+    0.017853136775181744
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.23,
+    3.897
+   ],
+   "truth_path_m": 13.11,
+   "goal_error_m": 0.07,
+   "goal_yaw_err_deg": 4.6,
+   "amcl_samples": 1005,
+   "amcl_err_max_m": 0.084,
+   "amcl_err_final_m": 0.029,
+   "elapsed_sim_s": 100.4,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 6,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": false,
+   "reason": "timeout 240s",
+   "status_code": -1,
+   "config": "default",
+   "start": [
+    -6.369056954332217,
+    1.850649875967806,
+    0.06116385036656158
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    3.165,
+    3.122
+   ],
+   "truth_path_m": 18.47,
+   "goal_error_m": 2.272,
+   "goal_yaw_err_deg": 61.0,
+   "amcl_samples": 2401,
+   "amcl_err_max_m": 2.1,
+   "amcl_err_final_m": 2.1,
+   "elapsed_sim_s": 240.0,
+   "nav_success": false,
+   "truth_success": false,
+   "false_success": false,
+   "truth_reached_0.15m": false,
+   "run": 7,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.3801860605011775,
+    1.8840250516517991,
+    -0.06890410003764369
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.251,
+    3.87
+   ],
+   "truth_path_m": 13.04,
+   "goal_error_m": 0.057,
+   "goal_yaw_err_deg": 5.2,
+   "amcl_samples": 896,
+   "amcl_err_max_m": 0.09,
+   "amcl_err_final_m": 0.029,
+   "elapsed_sim_s": 89.6,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 8,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.354278692779323,
+    1.8836594545112626,
+    -0.08145083132397042
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    5.242,
+    3.864
+   ],
+   "truth_path_m": 13.07,
+   "goal_error_m": 0.068,
+   "goal_yaw_err_deg": 4.6,
+   "amcl_samples": 887,
+   "amcl_err_max_m": 0.094,
+   "amcl_err_final_m": 0.024,
+   "elapsed_sim_s": 88.7,
+   "nav_success": true,
+   "truth_success": true,
+   "false_success": false,
+   "truth_reached_0.15m": true,
+   "run": 9,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  },
+  {
+   "success": true,
+   "status_code": 4,
+   "config": "default",
+   "start": [
+    -6.440328362316654,
+    1.934749436634746,
+    0.02074520627337821
+   ],
+   "goal": [
+    5.3,
+    3.9,
+    1.5708
+   ],
+   "truth_final": [
+    4.309,
+    3.831
+   ],
+   "truth_path_m": 14.52,
+   "goal_error_m": 0.994,
+   "goal_yaw_err_deg": 4.1,
+   "amcl_samples": 1116,
+   "amcl_err_max_m": 1.593,
+   "amcl_err_final_m": 0.96,
+   "elapsed_sim_s": 111.5,
+   "nav_success": true,
+   "truth_success": false,
+   "false_success": true,
+   "truth_reached_0.15m": false,
+   "run": 10,
+   "seed": 42,
+   "latch_triggers": 0,
+   "backup_triggers": 0
+  }
+ ]
+}

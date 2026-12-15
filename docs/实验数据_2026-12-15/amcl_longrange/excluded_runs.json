@@ -1,0 +1,12 @@
+[
+ {
+  "scene": "restaurant",
+  "config": "beam_tuned",
+  "run": 2,
+  "attempt": "2026-12-15 14:2x 首次尝试（该次运行在 14:22 被外部 SIGKILL 打断，run3–10 全部无效）",
+  "elapsed_sim_s": 252.9,
+  "goal_error_m": 6.275,
+  "reason": "timeout 240s",
+  "note": "即此前记录的 253 s 超时轮次；原始 CSV 已被 15:16 续跑的同名文件覆盖，仅存 JSON 记录，故单独列出、不计入最终 10 轮统计"
+ }
+]

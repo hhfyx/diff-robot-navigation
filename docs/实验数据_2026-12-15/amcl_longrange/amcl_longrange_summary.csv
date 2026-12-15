@@ -1,0 +1,5 @@
+scene,config,n,truth_success,nav_success,false_success,false_success_rate,drift_runs,drift_rate,A,B,C,goal_err_mean,goal_err_median,goal_err_max,yaw_err_mean,yaw_err_max,elapsed_mean,elapsed_median,elapsed_max,max_dev_max,over_0_5_total_s
+classroom,default,10,9,10,1,0.100,1,0.100,1,0,0,0.246,0.067,1.870,3.1,5.4,90.9,83.8,149.9,1.870,71.0
+classroom,beam_tuned,10,6,9,3,0.300,4,0.400,4,0,0,1.442,0.108,10.440,7.6,23.8,119.3,130.9,186.6,1.690,188.2
+restaurant,default,10,8,9,1,0.100,2,0.200,2,0,0,0.381,0.069,2.272,10.2,61.0,115.6,101.6,240.0,2.100,129.0
+restaurant,beam_tuned,10,6,8,2,0.200,4,0.400,2,2,0,6.744,0.090,64.397,15.9,89.9,117.5,104.4,197.6,76.494,290.6
