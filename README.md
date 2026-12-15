@@ -96,6 +96,7 @@ ros2 launch diff_chassis_description display.launch.py
 │   ├── 实验数据_2026-12-14/            规划对比与三场景批量导航数据
 │   ├── 实验数据_2026-12-15/            Nav2 闭环跟踪与 AMCL 长距离数据
 │   ├── 论文缺图清单.md                 论文待补图、来源与当前状态
+│   ├── 论文插图/                       论文成图（PNG + PDF/SVG）与生成脚本
 │   └── README.md                      文档索引与进度对照
 ├── src/                               ROS 2 工作空间
 │   ├── diff_chassis/                  机器人描述
@@ -219,6 +220,7 @@ T,<ms>,<vL>,<vR>,<tgtL>,<tgtR>,<tickL>,<tickR>,<dutyL>,<dutyR>,<lost>
 | [docs/任务书.docx](docs/任务书.docx) | 学校任务书（已填写） |
 | [docs/两个月执行计划.xlsx](docs/两个月执行计划.xlsx) | 60 天逐日逐时计划 |
 | [docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md](docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md) | 今日实验：闭环跟踪三组对照与 AMCL 长距离 40 轮 |
+| [docs/论文插图/README.md](docs/论文插图/README.md) | 论文插图成图（PNG + PDF/SVG）与生成脚本，按图号命名 |
 | [docs/论文缺图清单.md](docs/论文缺图清单.md) | 论文待补图、数据来源与当前状态 |
 
 ---
