@@ -1,0 +1,19 @@
+<library path="pathtrack_nav2_plugins">
+  <class name="pathtrack_nav2::BSplineSmoother"
+         type="pathtrack_nav2::BSplineSmoother"
+         base_class_type="nav2_core::Smoother">
+    <description>
+      三次 B 样条路径平滑：视线捷径取角点 → 控制点加密 → Tikhonov 正则最小二乘拟合，
+      在"偏离 ≤ max_deviation、曲率 ≤ max_curvature、无碰撞"的候选里取最大曲率最小者。
+    </description>
+  </class>
+  <class name="pathtrack_nav2::PurePursuitController"
+         type="pathtrack_nav2::PurePursuitController"
+         base_class_type="nav2_core::Controller">
+    <description>
+      自适应前视纯跟踪：Ld = clip(base + gain*v) / (1 + k_curv*|kappa|)，
+      kappa = 2 sin(alpha) / Ld，速度同时受弯道横向加速度与终点制动曲线约束；
+      终点段原地对齐路径末端朝向。
+    </description>
+  </class>
+</library>

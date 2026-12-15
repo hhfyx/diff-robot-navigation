@@ -47,7 +47,13 @@ firmware/Release/
 *.mcap
 bags/
 maps/*.pgm
-experiments/
+
+# experiments/ 下默认只放原始数据与日志（体积大，不入库），仅放开已整理的实验脚本目录
+experiments/*
+!experiments/2026-12-15/
+experiments/2026-12-15/*
+!experiments/2026-12-15/nav2_pathtrack/
+!experiments/2026-12-15/amcl_longrange/
 
 # 例外：导航验收必需的小地图（164x122，约 20 KB），随代码入库
 !src/diffbot_nav/maps/room_map.pgm

@@ -1,0 +1,47 @@
+<!--
+  带 B 样条平滑的导航行为树（2026-12-15 pathtrack 实验叠加版）。
+
+  与 Humble 默认 navigate_to_pose_w_replanning_and_recovery.xml 的差异：
+    把 ComputePathToPose 与 SmoothPath 一起放进 1 Hz 的 RateController，
+    FollowPath 在外层每 tick 跟随最新平滑路径。
+  注意：不能把 SmoothPath 直接放在 PipelineSequence 里——PipelineSequence 每个
+  tick（10 ms）都会重跑未返回 RUNNING 的子节点，平滑与碰撞检查会以 100 Hz 触发。
+  其余（代价地图清理、Spin/Wait/BackUp 恢复）与默认树一致，保证与 RPP 基线
+  只差"平滑"和"控制器"两项，便于归因。
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="1.0">
+          <Sequence name="PlanAndSmooth">
+            <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+              <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+              <ClearEntireCostmap name="ClearGlobalCostmap-Context" service_name="global_costmap/clear_entirely_global_costmap"/>
+            </RecoveryNode>
+            <RecoveryNode number_of_retries="1" name="SmoothPath">
+              <SmoothPath unsmoothed_path="{path}" smoothed_path="{smoothed_path}" smoother_id="bspline_smoother" max_smoothing_duration="2.0" check_for_collisions="true"/>
+              <ClearEntireCostmap name="ClearGlobalCostmap-Smoothing" service_name="global_costmap/clear_entirely_global_costmap"/>
+            </RecoveryNode>
+          </Sequence>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{smoothed_path}" controller_id="FollowPath"/>
+          <ClearEntireCostmap name="ClearLocalCostmap-Context" service_name="local_costmap/clear_entirely_local_costmap"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </Sequence>
+          <Spin spin_dist="1.57"/>
+          <Wait wait_duration="5"/>
+          <BackUp backup_dist="0.30" backup_speed="0.05"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

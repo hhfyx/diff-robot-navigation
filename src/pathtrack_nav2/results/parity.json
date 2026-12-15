@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "input": "acc_A_Dijkstra",
+   "nodes": 4,
+   "py_max_curvature": 1.5931,
+   "cpp_max_curvature": 1.156,
+   "py_deviation_max": 0.0122,
+   "cpp_deviation_max": 0.0091,
+   "py_c2_jump": 0.0615,
+   "cpp_c2_jump": 0.0339,
+   "py_length": 16.488,
+   "cpp_length": 16.483,
+   "curve_max_gap_m": 0.0083
+  },
+  {
+   "input": "room_A_Astar",
+   "nodes": 4,
+   "py_max_curvature": 1.5242,
+   "cpp_max_curvature": 1.9855,
+   "py_deviation_max": 0.026,
+   "cpp_deviation_max": 0.0166,
+   "py_c2_jump": 0.0539,
+   "cpp_c2_jump": 0.0635,
+   "py_length": 9.096,
+   "cpp_length": 9.101,
+   "curve_max_gap_m": 0.0195
+  },
+  {
+   "input": "rest_A_Dijkstra",
+   "nodes": 5,
+   "py_max_curvature": 3.6605,
+   "cpp_max_curvature": 2.7573,
+   "py_deviation_max": 0.0236,
+   "cpp_deviation_max": 0.0189,
+   "py_c2_jump": 0.2014,
+   "cpp_c2_jump": 0.108,
+   "py_length": 12.278,
+   "cpp_length": 12.258,
+   "curve_max_gap_m": 0.0168
+  }
+ ],
+ "note": "Python 用 scipy splprep(s=delta^2*n)，C++ 用二阶差分 Tikhonov 正则 + lambda 网格；正则语义不同，故以几何指标与最大点距对照，不要求逐点一致。"
+}
