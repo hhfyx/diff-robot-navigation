@@ -1,0 +1,49 @@
+diff -ruN a/src/diffbot_control/CMakeLists.txt b/src/diffbot_control/CMakeLists.txt
+--- a/src/diffbot_control/CMakeLists.txt	2026-12-15 14:05:38.217236896 +0800
++++ b/src/diffbot_control/CMakeLists.txt	2026-12-15 14:05:38.272235826 +0800
+@@ -38,6 +38,10 @@
+ # 硬件插件声明：这两个类都挂在 gazebo_ros2_control::GazeboSystemInterface /
+ # hardware_interface::SystemInterface 下，供 controller_manager 的 hardware_components 加载。
+ pluginlib_export_plugin_description_file(gazebo_ros2_control diffbot_control_plugins.xml)
++# 实车：controller_manager 按 hardware_interface::SystemInterface 加载硬件插件，
++# 必须单独导出到 hardware_interface 的 pluginlib 索引，否则实车启动直接报
++# "class diffbot_control/DiffBotSerialSystem ... does not exist"。
++pluginlib_export_plugin_description_file(hardware_interface diffbot_control_serial_plugins.xml)
+ 
+ install(TARGETS ${PROJECT_NAME}
+   ARCHIVE DESTINATION lib
+@@ -46,6 +50,7 @@
+ )
+ install(DIRECTORY include/ DESTINATION include)
+ install(FILES diffbot_control_plugins.xml DESTINATION share/${PROJECT_NAME})
++install(FILES diffbot_control_serial_plugins.xml DESTINATION share/${PROJECT_NAME})
+ 
+ ament_export_include_directories(include)
+ ament_export_libraries(${PROJECT_NAME})
+diff -ruN a/src/diffbot_control/diffbot_control_serial_plugins.xml b/src/diffbot_control/diffbot_control_serial_plugins.xml
+--- a/src/diffbot_control/diffbot_control_serial_plugins.xml	1970-01-01 08:00:00.000000000 +0800
++++ b/src/diffbot_control/diffbot_control_serial_plugins.xml	2026-12-15 14:05:38.246236332 +0800
+@@ -0,0 +1,23 @@
++<library path="diffbot_control">
++  <!--
++    实车串口硬件接口的独立插件描述。
++
++    为什么单独一个 XML：
++      controller_manager 的硬件插件按 hardware_interface::SystemInterface 基类加载，
++      pluginlib 只会扫描 ament index 里的 hardware_interface__pluginlib__plugin；
++      仓库原来的 diffbot_control_plugins.xml 是通过
++      pluginlib_export_plugin_description_file(gazebo_ros2_control ...) 导出的，
++      只对 gazebo_ros2_control::GazeboSystemInterface 可见。
++      结果就是：仿真能加载 DiffBotSystem，实车 controller_manager 加载
++      DiffBotSerialSystem 时直接抛
++      "class diffbot_control/DiffBotSerialSystem ... does not exist"。
++  -->
++  <class
++    name="diffbot_control/DiffBotSerialSystem"
++    type="diffbot_control::DiffBotSerialSystem"
++    base_class_type="hardware_interface::SystemInterface">
++    <description>
++      实车串口硬件接口骨架：串口帧收发尚未实现，右轮符号在接口层归一化。
++    </description>
++  </class>
++</library>

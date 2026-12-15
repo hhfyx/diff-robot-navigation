@@ -1,0 +1,49 @@
+diff -ruN a/src/diff_chassis/urdf/diff_chassis.urdf.xacro b/src/diff_chassis/urdf/diff_chassis.urdf.xacro
+--- a/src/diff_chassis/urdf/diff_chassis.urdf.xacro	2026-12-15 14:05:38.018240767 +0800
++++ b/src/diff_chassis/urdf/diff_chassis.urdf.xacro	2026-12-15 14:05:38.055240047 +0800
+@@ -563,4 +563,45 @@
+     </gazebo>
+   </xacro:if>
+ 
++  <!-- ==================== 实车 ros2_control 硬件块（use_gazebo:=false 时生效） ====================
++       仿真分支的 <ros2_control> 由 gazebo_ros2_control 在 <gazebo> 内声明，只在
++       use_gazebo:=true 时出现；实车没有 Gazebo，必须由 URDF 直接声明硬件块，
++       否则 controller_manager 的 resource_manager 找不到 left/right_wheel_joint 的接口。
++
++       硬件插件 diffbot_control/DiffBotSerialSystem 目前是接口骨架：
++       read()/write() 返回 ERROR（串口协议尚未实现）。本块的作用是把
++       "controller_manager + joint_state_broadcaster + diff_drive_controller + 实车硬件接口"
++       这条链路的声明补全，协议实现后无需再改 URDF。
++
++       右轮物理轴为 (0,-1,0)，"前进为正"在硬件接口层取反（<param name="invert">true</param>），
++       与仿真分支的 diffbot_control/DiffBotSystem 保持同一约定，不改 URDF 轴。 -->
++  <xacro:unless value="$(arg use_gazebo)">
++    <ros2_control name="DiffBotSerialSystem" type="system">
++      <hardware>
++        <plugin>diffbot_control/DiffBotSerialSystem</plugin>
++        <!-- udev 固定名，见 real_bringup/imu/udev/99-diffbot.rules -->
++        <param name="serial_port">/dev/diffbot</param>
++        <param name="baudrate">115200</param>
++      </hardware>
++      <joint name="left_wheel_joint">
++        <command_interface name="velocity">
++          <param name="min">-10</param>
++          <param name="max">10</param>
++        </command_interface>
++        <state_interface name="position"/>
++        <state_interface name="velocity"/>
++      </joint>
++      <joint name="right_wheel_joint">
++        <!-- 右轮物理轴 (0,-1,0)：位置/速度/指令在硬件接口层取反 -->
++        <param name="invert">true</param>
++        <command_interface name="velocity">
++          <param name="min">-10</param>
++          <param name="max">10</param>
++        </command_interface>
++        <state_interface name="position"/>
++        <state_interface name="velocity"/>
++      </joint>
++    </ros2_control>
++  </xacro:unless>
++
+ </robot>

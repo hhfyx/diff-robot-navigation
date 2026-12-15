@@ -113,6 +113,12 @@ ros2 launch diff_chassis_description display.launch.py
 ├── firmware/                          STM32 固件（硬件同学维护）
 ├── scripts/                           环境自检、依赖安装、编译
 ├── tools/                             模型分析工具
+├── real_bringup/                      实车 bringup：雷达/IMU 驱动、udev、ros2_control 补丁与验证
+│   ├── sllidar/                       sllidar_ros2 源码编译 + A2 launch
+│   ├── imu/                           H30 mini 驱动骨架 + 三条 udev 规则
+│   ├── ros2_control/                  URDF / 插件导出补丁 + 实车 controller launch
+│   ├── params/                        实车参数副本（EKF 50 Hz、use_sim_time false）
+│   └── validation/                    无硬件验证脚本（run_all.sh）
 └── .gitignore / .gitattributes
 ```
 

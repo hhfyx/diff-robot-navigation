@@ -1,0 +1,25 @@
+# /etc/udev/rules.d/99-imu.rules
+#
+# 目标：把 WHEELTEC H30 mini IMU 固定成 /dev/imu（imu.launch.py 的默认串口）。
+#
+# ⚠️ 草稿：三个匹配项全部待实测。H30 mini 的 USB 转接方案厂家资料未给出，
+#    可能是 CH340/CP210x/FT232/CDC-ACM 之一，必须实测。
+#
+#    实测命令（只插 IMU 时）：
+#      lsusb
+#      udevadm info -a -n /dev/ttyUSB0 | grep -E 'idVendor|idProduct|serial'
+#      dmesg | tail -20        # 确认枚举成 ttyUSB* 还是 ttyACM*
+#
+# 注意：
+#   1. 若枚举为 /dev/ttyACM*，把 KERNEL 改为 "ttyACM*"。
+#   2. 波特率不由 udev 决定，imu.launch.py 的 baudrate 参数必须按厂家手册填；
+#      填错时现象是 /imu/data 不发布、串口有大量校验错（节点 5 s 统计日志可见）。
+#   3. 安装后：
+#        sudo udevadm control --reload-rules
+#        sudo udevadm trigger --subsystem-match=tty
+#     检查：ls -l /dev/imu，然后
+#        python3 real_bringup/imu/imu_driver.py \
+#          --ros-args -p port:=/dev/imu -p baudrate:=<手册值>
+#   4. IMU 与底盘/雷达若共用同款无序列号转接芯片，必须按 KERNELS 物理端口区分。
+#
+SUBSYSTEM=="tty", KERNEL=="ttyUSB*", ATTRS{idVendor}=="<待实测>", ATTRS{idProduct}=="<待实测>", ATTRS{serial}=="<待实测>", SYMLINK+="imu", MODE="0660", GROUP="dialout"

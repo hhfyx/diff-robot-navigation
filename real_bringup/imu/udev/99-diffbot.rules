@@ -1,0 +1,23 @@
+# /etc/udev/rules.d/99-diffbot.rules
+#
+# 目标：把 STM32 底盘的 USB-TTL 固定成 /dev/diffbot，避免插拔顺序变化后
+#       底盘、雷达、IMU 的 /dev/ttyUSB* 编号互换。
+#
+# ⚠️ 草稿：idVendor / idProduct / serial 全部待实测，未实测前不要安装。
+#    实测命令（插上底盘、拔掉雷达和 IMU 后执行）：
+#      lsusb
+#      udevadm info -a -n /dev/ttyUSB0 | grep -E 'idVendor|idProduct|serial'
+#      udevadm info -q property -n /dev/ttyUSB0 | grep -E 'ID_VENDOR_ID|ID_MODEL_ID|ID_SERIAL_SHORT'
+#
+# 注意：
+#   1. CH340 一类芯片的 serial 可能为空，此时不能按序列号匹配，
+#      改为按 USB 端口路径匹配：ATTRS{devpath}=="1.2" 或 KERNELS=="1-2.3"，
+#      并要求底盘固定插在同一个物理 USB 口。
+#   2. 规则只在设备插入时生效。安装后：
+#        sudo udevadm control --reload-rules
+#        sudo udevadm trigger --subsystem-match=tty
+#      重新插拔 USB 后检查：ls -l /dev/diffbot
+#   3. 权限：把当前用户加入 dialout 组（sudo usermod -aG dialout $USER，重新登录）。
+#   4. 若设备枚举为 /dev/ttyACM*（CDC-ACM），把 KERNEL 改成 "ttyACM*"。
+#
+SUBSYSTEM=="tty", KERNEL=="ttyUSB*", ATTRS{idVendor}=="<待实测>", ATTRS{idProduct}=="<待实测>", ATTRS{serial}=="<待实测>", SYMLINK+="diffbot", MODE="0660", GROUP="dialout"

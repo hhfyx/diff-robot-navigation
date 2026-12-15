@@ -1,0 +1,23 @@
+<library path="diffbot_control">
+  <!--
+    实车串口硬件接口的独立插件描述。
+
+    为什么单独一个 XML：
+      controller_manager 的硬件插件按 hardware_interface::SystemInterface 基类加载，
+      pluginlib 只会扫描 ament index 里的 hardware_interface__pluginlib__plugin；
+      仓库原来的 diffbot_control_plugins.xml 是通过
+      pluginlib_export_plugin_description_file(gazebo_ros2_control ...) 导出的，
+      只对 gazebo_ros2_control::GazeboSystemInterface 可见。
+      结果就是：仿真能加载 DiffBotSystem，实车 controller_manager 加载
+      DiffBotSerialSystem 时直接抛
+      "class diffbot_control/DiffBotSerialSystem ... does not exist"。
+  -->
+  <class
+    name="diffbot_control/DiffBotSerialSystem"
+    type="diffbot_control::DiffBotSerialSystem"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>
+      实车串口硬件接口骨架：串口帧收发尚未实现，右轮符号在接口层归一化。
+    </description>
+  </class>
+</library>

@@ -1,0 +1,24 @@
+# /etc/udev/rules.d/99-rplidar.rules
+#
+# 目标：把 RPLIDAR A2 固定成 /dev/rplidar（sllidar_a2.launch.py 的默认串口）。
+#
+# ⚠️ 草稿：序列号待实测；idVendor/idProduct 也需要本机复核。
+#    RPLIDAR A2 官方/常见转接方案是 CP210x，上游 sllidar_ros2 自带规则使用：
+#      idVendor=10c4  idProduct=ea60
+#    但同型号不同批次可能换成 CH340(1a86:7523) 或 FT232(0403:6001)，不能照抄。
+#
+#    实测命令（只插雷达时）：
+#      lsusb
+#      udevadm info -a -n /dev/ttyUSB0 | grep -E 'idVendor|idProduct|serial'
+#
+# 注意：
+#   1. A2 的 USB 转接板多数没有唯一序列号，此时 serial 为空，
+#      只能按物理端口匹配（KERNELS=="1-2.4"），并固定插同一个口。
+#   2. 安装后：
+#        sudo udevadm control --reload-rules
+#        sudo udevadm trigger --subsystem-match=tty
+#     检查：ls -l /dev/rplidar，然后 ros2 topic hz /scan 应为 ~10 Hz。
+#   3. 雷达和底盘若使用同款转接芯片且都没有序列号，
+#      必须用不同物理端口 + KERNELS 规则区分，否则两个 SYMLINK 会指向同一设备。
+#
+SUBSYSTEM=="tty", KERNEL=="ttyUSB*", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="<待实测>", SYMLINK+="rplidar", MODE="0660", GROUP="dialout"

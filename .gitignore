@@ -61,6 +61,11 @@ experiments/
 !src/diffbot_nav/scenes/hotel/map/*.pgm
 !src/diffbot_nav/scenes/classroom/map/*.pgm
 
+# ---------- 实车 bringup 本地产物（脚本可复现，不入库）----------
+real_bringup/sllidar/ws_sllidar/
+real_bringup/sllidar/ros_log/
+real_bringup/validation/results/
+
 # ---------- 编辑器 / IDE ----------
 .vscode/*
 !.vscode/launch.json

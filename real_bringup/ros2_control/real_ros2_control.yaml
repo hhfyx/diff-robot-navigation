@@ -1,0 +1,58 @@
+# 实车 ros2_control 控制器配置（use_gazebo:=false 分支）
+#
+# 与仿真用的 diff_chassis/config/ros2_control.yaml 的差异只有两处：
+#   1. use_sim_time: false（实车没有 /clock）
+#   2. update_rate: 50（与固件 50 Hz 遥测同频；仿真里是 100）
+# 其余控制器参数、话题名、轮距/轮径与仿真保持一致，便于对比。
+#
+# 铁律（规格书 4.4 节）：
+#   enable_odom_tf 必须为 false —— odom -> base_footprint 只由 robot_localization EKF 发布。
+#   若这里打开，/tf 会出现两个 odom->base_footprint 源，AMCL 会随机跳变。
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # Hz；串口遥测 50 Hz，再高只会重复读同一帧
+    use_sim_time: false
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+diff_drive_controller:
+  ros__parameters:
+    left_wheel_names: ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
+
+    # 与 URDF 中的 xacro 属性一致：网格实测 126 mm 轮、422.3 mm 轮距
+    wheel_separation: 0.4223
+    wheel_radius: 0.063
+
+    wheel_separation_multiplier: 1.0
+    left_wheel_radius_multiplier: 1.0
+    right_wheel_radius_multiplier: 1.0
+
+    publish_rate: 50.0
+    odom_frame_id: odom
+    base_frame_id: base_footprint
+    pose_covariance_diagonal: [0.001, 0.001, 0.0, 0.0, 0.0, 0.01]
+    twist_covariance_diagonal: [0.001, 0.0, 0.0, 0.0, 0.0, 0.01]
+
+    # 实车用编码器位置差分；open_loop=true 会退化成"按指令积分"，不能用于定位
+    open_loop: false
+    position_feedback: true
+    enable_odom_tf: false  # 只允许 EKF 发布 odom -> base_footprint
+
+    cmd_vel_timeout: 0.5
+    use_stamped_vel: false
+    velocity_rolling_window_size: 10
+
+    # 与固件断链保护（500 ms）对齐：cmd_vel_timeout 0.5 s 内没指令就停车
+    linear.x.has_velocity_limits: true
+    linear.x.has_acceleration_limits: false
+    linear.x.max_velocity: 0.4
+    linear.x.min_velocity: -0.4
+    angular.z.has_velocity_limits: true
+    angular.z.has_acceleration_limits: false
+    angular.z.max_velocity: 1.5
+    angular.z.min_velocity: -1.5
