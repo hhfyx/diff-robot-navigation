@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>diffbot_pathtrack</name>
+  <version>0.1.0</version>
+  <description>
+    任务 7 离线工具：对 planner_bench 已入库的 Dijkstra / A* / RRT* 栅格路径做
+    三次贝塞尔与三次 B 样条平滑（含碰撞、最大曲率、最大偏离约束与候选搜索），
+    并用自适应前视纯跟踪（pure pursuit）做跟踪仿真与指标评估，输出 CSV / JSON 与图表。
+    纯 Python 离线实现，不依赖 ROS 运行时，也不修改规划器与 nav2 配置。
+  </description>
+
+  <maintainer email="1792472354@qq.com">hhfyx</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,37 @@
+# 任务 7：路径平滑 + 纯跟踪 约束参数快照
+# 与 INTERFACE.md §5 一一对应；修改此处即视为改变实验口径，需在 report.md 记录。
+
+vehicle:
+  wheel_separation: 0.4223   # URDF 实测轮距（固件默认 0.330 不可用）
+  wheel_radius: 0.063
+  footprint: [0.44, 0.44]    # nav2_params.yaml 矩形 footprint
+  max_speed: 0.25            # 与 2026-12-14 DWA/TEB 实验整定的巡航上限一致
+  max_accel: 0.40
+  max_decel: 0.50
+  max_yaw_rate: 1.20         # 与 nav2 rotational_acc_lim 同量级
+  max_lateral_accel: 0.60    # 弯道限速 v <= sqrt(a_lat / kappa)
+
+smoothing:
+  max_curvature: 4.0         # 1/m；由 1.2/0.25=4.8 取 20% 余量
+  min_turning_radius: 0.25   # m = 1 / max_curvature
+  max_deviation: 0.08        # m，相对输入折线的最大允许偏离
+  resample_step: 0.05        # 与 planner_bench 曲率口径一致
+  dense_step: 0.01           # 评估/跟踪统一稠密采样步长
+  bezier_cut_ratios: [0.50, 0.45, 0.40, 0.35, 0.30, 0.25, 0.20, 0.15, 0.10]
+  bspline_deviation_candidates: [0.00, 0.01, 0.02, 0.03, 0.05, 0.07, 0.10]
+  min_node_spacing: 0.50     # 合并碎段的最小节点间距，避免角点曲率不可行
+  bspline_control_step: 0.40  # 拟合前按该间距均匀加密控制点，避免长短段悬殊导致过冲
+  bspline_endpoint_weight: 30.0
+
+tracking:
+  dt: 0.02                   # 50 Hz 控制/积分步长
+  lookahead_base: 0.30       # Ld = base + gain * v
+  lookahead_gain: 1.20
+  lookahead_min: 0.30
+  lookahead_max: 0.90
+  curvature_gain: 0.60       # Ld <- Ld / (1 + gain * |kappa|)
+  goal_tolerance: 0.08       # 终点位置误差阈值（成功判据）
+  time_limit: 300.0          # 单次跟踪仿真上限，秒
+  tau_v: 0.12                # 速度执行器一阶滞后时间常数
+  tau_w: 0.08                # 角速度执行器一阶滞后时间常数
+  lateral_offsets: [-0.05, 0.0, 0.05]
