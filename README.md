@@ -26,7 +26,7 @@
 - Ubuntu 22.04 LTS
 - ROS 2 Humble Hawksbill
 - Nav2（navigation2）
-- slam_toolbox（建图）/ AMCL（定位）
+- Cartographer（建图，slam_toolbox 作对照）/ AMCL（定位）
 - robot_localization（EKF 融合）
 - Gazebo（仿真）
 - ros2_control（底盘控制）
@@ -91,6 +91,11 @@ ros2 launch diff_chassis_description display.launch.py
 │   ├── 执行计划_按导师任务书.xlsx       ★ 24 周计划（2026.12–2027.05）
 │   ├── 技术规格书.md / .docx          技术规格与故障速查
 │   ├── 开题报告.docx
+│   ├── 实验记录_2026-12-14_*.md        局部规划对比、DWA 终点闩锁
+│   ├── 实验记录_2026-12-15_*.md        闭环跟踪对比与 AMCL 长距离对照
+│   ├── 实验数据_2026-12-14/            规划对比与三场景批量导航数据
+│   ├── 实验数据_2026-12-15/            Nav2 闭环跟踪与 AMCL 长距离数据
+│   ├── 论文缺图清单.md                 论文待补图、来源与当前状态
 │   └── README.md                      文档索引与进度对照
 ├── src/                               ROS 2 工作空间
 │   ├── diff_chassis/                  机器人描述
@@ -103,13 +108,21 @@ ros2 launch diff_chassis_description display.launch.py
 │   │   └── diffbot_serial_system.cpp  实车串口（骨架，待实现）
 │   ├── diffbot_bringup/               顶层启动
 │   │   ├── launch/                    bringup / mapping / localization
-│   │   └── config/                    ekf / amcl / slam_toolbox
-│   └── diffbot_nav/                   导航
+│   │   └── config/                    ekf / amcl / cartographer / slam_toolbox
+│   ├── diffbot_nav/                   导航
 │       ├── config/nav2_params.yaml
 │       ├── diffbot_nav/send_goals.py  单点导航量化测试
 │       ├── launch/                    nav / nav_gui / nav_slam
 │       ├── maps/room_map
 │       └── worlds/mapping_quality.world
+│   ├── diffbot_pathtrack/             路径平滑与纯跟踪（贝塞尔/B 样条 + 纯跟踪离线评估）
+│   ├── latched_goal_shim/             DWA 终点闩锁与反向恢复控制器
+│   └── pathtrack_nav2/                Nav2 纯跟踪插件与 B 样条平滑行为树
+├── planner_bench/                     自编全局规划基准（A*/Dijkstra/RRT* + 结果图表）
+├── experiments/                       按日期归档的实验驱动脚本与参数
+│   └── 2026-12-15/
+│       ├── nav2_pathtrack/            Nav2 闭环三组对照
+│       └── amcl_longrange/            AMCL 长距离 40 轮对照
 ├── firmware/                          STM32 固件（硬件同学维护）
 ├── scripts/                           环境自检、依赖安装、编译
 ├── tools/                             模型分析工具
@@ -130,21 +143,21 @@ ros2 launch diff_chassis_description display.launch.py
 
 | 任务书条目 | 内容 | 状态 | 计划周次 |
 |---|---|---|---|
-| 1 | 系统建模：运动学、里程计模型、URDF 与 TF | ✅ 基本完成 | 1–2 |
-| 2 | 环境感知与建图：**gmapping 或 cartographer** | ⚠️ 用 slam_toolbox，需替换 | 3–4 |
-| 3 | 多源里程计融合：EKF + 三类试验 | ✅ 融合完成，试验待补 | 5–6 |
-| 4 | 全局定位：AMCL + 参数影响分析 | ✅ 定位完成，分析待补 | 7–8 |
-| 5 | 全局规划：**自编 A\*、Dijkstra、RRT\*** | 🔲 未开始 | 9–12 |
-| 6 | 局部规划：DWA 与 TEB，动静障碍对比 | ⚠️ 现用 RPP，需改 | 13–15 |
-| 7 | **轨迹平滑（贝塞尔/B样条）+ 纯跟踪** | 🔲 未开始 | 17–18 |
-| 8 | 仿真与实物验证：≥3 场景 ×10 次 | 🔲 仿真部分可做 | 19–21 |
+| 1 | 系统建模：运动学、里程计模型、URDF 与 TF | ✅ 完成 | 1–2 |
+| 2 | 环境感知与建图：**gmapping 或 cartographer** | ✅ Cartographer 为主、slam_toolbox 作对照；三场景与验收场景地图均已入库 | 3–4 |
+| 3 | 多源里程计融合：EKF + 三类试验 | ✅ 完成，T1–T4 各 3 次有效样本（撞墙无效样本已归档） | 5–6 |
+| 4 | 全局定位：AMCL + 参数影响分析 | ✅ 完成，240 次参数矩阵 + 40 轮长距离对照 | 7–8 |
+| 5 | 全局规划：**自编 A\*、Dijkstra、RRT\*** | ✅ 完成，5 张地图 10 组起终点 × 10 次重复 | 9–12 |
+| 6 | 局部规划：DWA 与 TEB，动静障碍对比 | ✅ 完成，DWA 与 TEB 均已接入，静态与动态障碍对比均已跑完 | 13–15 |
+| 7 | **轨迹平滑（贝塞尔/B样条）+ 纯跟踪** | ✅ 完成，离线基准 + Nav2 闭环三组验证 | 17–18 |
+| 8 | 仿真与实物验证：≥3 场景 ×10 次 | ✅ 仿真完成（3 场景 × 10 次，真值 25/30）；🔲 实物待硬件 | 19–21 |
 | 9 | 撰写论文（正文 ≥1.5 万字） | 🔲 未开始 | 23–24 |
 
 **与早期计划的关键差异**（重要）：
 
-- 建图从 slam_toolbox 改为 **gmapping / cartographer**
-- 全局规划要求**自编算法**，不是配置现成插件
-- 新增**路径平滑**与**纯跟踪控制**两个环节，原计划完全没有
+- 建图已由 slam_toolbox 切换为 **Cartographer**，slam_toolbox 保留作对照
+- 全局规划已**自编完成** A\*/Dijkstra/RRT\*，不是配置现成插件
+- 新增的**路径平滑**（贝塞尔/B 样条）与**纯跟踪控制**均已完成，并做了离线基准与 Nav2 闭环验证
 
 详细周计划见 `docs/执行计划_按导师任务书.xlsx`。
 
@@ -205,6 +218,8 @@ T,<ms>,<vL>,<vR>,<tgtL>,<tgtR>,<tickL>,<tickR>,<dutyL>,<dutyR>,<lost>
 | [docs/开题报告.docx](docs/开题报告.docx) | 毕设开题报告 |
 | [docs/任务书.docx](docs/任务书.docx) | 学校任务书（已填写） |
 | [docs/两个月执行计划.xlsx](docs/两个月执行计划.xlsx) | 60 天逐日逐时计划 |
+| [docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md](docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md) | 今日实验：闭环跟踪三组对照与 AMCL 长距离 40 轮 |
+| [docs/论文缺图清单.md](docs/论文缺图清单.md) | 论文待补图、数据来源与当前状态 |
 
 ---
 
