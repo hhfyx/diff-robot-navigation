@@ -220,7 +220,7 @@ T,<ms>,<vL>,<vR>,<tgtL>,<tgtR>,<tickL>,<tickR>,<dutyL>,<dutyR>,<lost>
 | [docs/任务书.docx](docs/任务书.docx) | 学校任务书（已填写） |
 | [docs/两个月执行计划.xlsx](docs/两个月执行计划.xlsx) | 60 天逐日逐时计划 |
 | [docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md](docs/实验记录_2026-12-15_闭环跟踪对比与AMCL长距离对照.md) | 今日实验：闭环跟踪三组对照与 AMCL 长距离 40 轮 |
-| [docs/论文插图/README.md](docs/论文插图/README.md) | 论文插图成图（PNG + PDF/SVG）与生成脚本，按图号命名 |
+| [docs/论文插图/README.md](docs/论文插图/README.md) | 论文插图成图（示意图 / 数据图 / 截图）与生成、抓屏脚本，按图号命名 |
 | [docs/论文缺图清单.md](docs/论文缺图清单.md) | 论文待补图、数据来源与当前状态 |
 
 ---
